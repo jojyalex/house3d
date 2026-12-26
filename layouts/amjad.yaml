@@ -283,8 +283,8 @@ levels:
         offset: 2340
         width: 1000
         height: 2200
-        style: planks
-        frame: teak
+        style: stepped_glass
+        frame: mahogany
       - id: W_side_l
         type: window
         room: gf_living
@@ -294,8 +294,8 @@ levels:
         sill: 0
         height: 2200
         curtain: false
-        frame: teak
-        trim: teak
+        frame: mahogany
+        trim: mahogany
         sash: true
         blind: zebra
       - id: W_side_r
@@ -307,8 +307,8 @@ levels:
         sill: 0
         height: 2200
         curtain: false
-        frame: teak
-        trim: teak
+        frame: mahogany
+        trim: mahogany
         sash: true
         blind: zebra
       - id: W_liv_s
@@ -672,7 +672,7 @@ levels:
         type: sideboard
         at:
           - 115
-          - 98
+          - 112
         size:
           - 2500
           - 450
@@ -682,7 +682,7 @@ levels:
         type: decor
         at:
           - 152
-          - 112
+          - 126
         size:
           - 2559
           - 392
@@ -874,13 +874,13 @@ levels:
       - room: gf_kitchen
         type: closet
         at:
-          - 1905
+          - 2780
           - 58
         size:
-          - 1495
+          - 620
           - 600
         facing: north
-        model: custom/kit_fridge_wall
+        model: custom/kit_larder
       - room: gf_kitchen
         type: fridge
         at:
@@ -946,7 +946,7 @@ levels:
         size:
           - 350
           - 350
-        model: custom/kit_glass_unit_l
+        model: custom/kit_wall_unit_350
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -955,7 +955,7 @@ levels:
         size:
           - 470
           - 350
-        model: custom/kit_glass_unit_r
+        model: custom/kit_wall_unit_470
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -1083,8 +1083,8 @@ levels:
       - room: gf_work_area
         type: fridge
         at:
-          - 125
-          - 125
+          - 142
+          - 142
         size:
           - 600
           - 640
@@ -1094,7 +1094,7 @@ levels:
         type: washing_machine
         at:
           - 2190
-          - 1532
+          - 1505
         size:
           - 600
           - 560
@@ -1162,7 +1162,7 @@ levels:
         type: decor
         at:
           - 3880
-          - 1920
+          - 1908
         size:
           - 460
           - 160
@@ -1203,7 +1203,7 @@ levels:
         type: dining_table
         at:
           - 3150
-          - 120
+          - 142
         size:
           - 700
           - 450

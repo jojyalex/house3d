@@ -3546,14 +3546,14 @@ library:
     tags:
       - kitchen
     color_slots: []
-  custom/kit_fridge_wall:
-    name: Fridge Surround and Larder
+  custom/kit_larder:
+    name: Kitchen Larder Unit
     category: storage
     type: closet
     collection: custom
-    file: models/custom/kit_fridge_wall.glb
+    file: models/custom/kit_larder.glb
     size:
-      - 1495
+      - 620
       - 600
     height: 2300
     fit: none
@@ -3576,19 +3576,12 @@ library:
     tags:
       - kitchen
     color_slots: []
-  custom/kit_glass_unit_l:
-    name: Reeded Glass Wall Unit 350
+  custom/kit_wall_unit_350:
+    name: White Wall Unit 350
     category: storage
     type: wall_cabinet
     collection: custom
-    file: models/custom/kit_glass_unit_l.glb
-    lights:
-      bulb0:
-        intensity: 0.9
-        color: '#ffdca8'
-        distance: 0.9
-        room: true
-        beam: down
+    file: models/custom/kit_wall_unit_350.glb
     size:
       - 350
       - 350
@@ -3599,19 +3592,12 @@ library:
     tags:
       - kitchen
     color_slots: []
-  custom/kit_glass_unit_r:
-    name: Reeded Glass Wall Unit 470
+  custom/kit_wall_unit_470:
+    name: White Wall Unit 470
     category: storage
     type: wall_cabinet
     collection: custom
-    file: models/custom/kit_glass_unit_r.glb
-    lights:
-      bulb0:
-        intensity: 0.9
-        color: '#ffdca8'
-        distance: 0.9
-        room: true
-        beam: down
+    file: models/custom/kit_wall_unit_470.glb
     size:
       - 470
       - 350
@@ -3623,7 +3609,7 @@ library:
       - kitchen
     color_slots: []
   custom/kit_wall_unit:
-    name: Oak Wall Unit 530
+    name: White Wall Unit 530
     category: storage
     type: wall_cabinet
     collection: custom
@@ -3639,7 +3625,7 @@ library:
       - kitchen
     color_slots: []
   custom/kit_wall_unit_east:
-    name: Oak Wall Unit 660
+    name: White Wall Unit 660
     category: storage
     type: wall_cabinet
     collection: custom
@@ -3656,7 +3642,7 @@ library:
       - kitchen
     color_slots: []
   custom/kit_hood:
-    name: Black Angled Chimney with Oak Cornice
+    name: Black Angled Chimney
     category: other
     type: chimney
     collection: custom

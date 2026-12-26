@@ -1617,6 +1617,8 @@ levels:
         sill: 200
         height: 2000
         sheer: true
+        drape: '#c99f97'
+        rod: brass
       - id: W_bed3_w
         type: window
         room: ff_bedroom_3
@@ -1626,6 +1628,8 @@ levels:
         sill: 200
         height: 2000
         sheer: true
+        drape: '#c99f97'
+        rod: brass
       - id: W_ff_b2
         type: window
         room: ff_bedroom_2
@@ -2179,7 +2183,137 @@ levels:
           - 1981
           - 1649
         facing: east
-        model: custom/barnley_bunk_bed
+        model: custom/girls_bunk_bed
+      - room: ff_bedroom_3
+        type: feature_wall
+        at:
+          - 3707
+          - 115
+        size:
+          - 3982
+          - 20
+        facing: west
+        finish: wallpaper_garden
+        height: 2670
+        cutout:
+          - 1460
+          - 2280
+          - 2160
+      - room: ff_bedroom_3
+        type: desk
+        at:
+          - 3257
+          - 130
+        size:
+          - 1400
+          - 450
+        facing: west
+        model: custom/girls_vanity
+      - room: ff_bedroom_3
+        type: chair
+        at:
+          - 2980
+          - 251
+        size:
+          - 407
+          - 407
+        facing: west
+        model: custom/girls_stool
+        color: '#b3a0cb'
+      - room: ff_bedroom_3
+        type: chair
+        at:
+          - 2980
+          - 1001
+        size:
+          - 407
+          - 407
+        facing: west
+        model: custom/girls_stool
+      - room: ff_bedroom_3
+        type: shelf
+        at:
+          - 1968
+          - 118
+        size:
+          - 840
+          - 300
+        facing: north
+        model: custom/girls_bookcase
+      - room: ff_bedroom_3
+        type: clock
+        at:
+          - 1928
+          - 116
+        size:
+          - 438
+          - 22
+        facing: north
+        model: custom/girls_art_moon
+        mount: 1190
+      - room: ff_bedroom_3
+        type: clock
+        at:
+          - 2410
+          - 116
+        size:
+          - 438
+          - 22
+        facing: north
+        model: custom/girls_art_sun
+        mount: 1190
+      - room: ff_bedroom_3
+        type: armchair
+        at:
+          - 128
+          - 2262
+        size:
+          - 762
+          - 778
+        facing: east
+        model: custom/girls_shell_chair
+      - room: ff_bedroom_3
+        type: side_table
+        at:
+          - 1130
+          - 2500
+        size:
+          - 395
+          - 422
+        facing: south
+        model: custom/girls_petal_table
+      - room: ff_bedroom_3
+        type: clock
+        at:
+          - 116
+          - 2170
+        size:
+          - 1014
+          - 41
+        facing: east
+        model: custom/girls_butterflies
+        mount: 1230
+      - room: ff_bedroom_3
+        type: clock
+        at:
+          - 3612
+          - 2415
+        size:
+          - 816
+          - 95
+        facing: west
+        model: custom/girls_peg_rail
+        mount: 960
+      - room: ff_bedroom_3
+        type: rug
+        at:
+          - 1965
+          - 1290
+        size:
+          - 1473
+          - 1500
+        facing: south
+        model: custom/girls_rug
       - room: ff_bedroom_3
         type: closet
         at:
@@ -2191,54 +2325,6 @@ levels:
         facing: south
         height: 2150
         finish: teak_white
-      - room: ff_bedroom_3
-        type: sideboard
-        at:
-          - 3307
-          - 2465
-        size:
-          - 800
-          - 420
-        facing: west
-        model: classy/hazel-chest-of-drawyer
-        height: 780
-      - room: ff_bedroom_3
-        type: mirror
-        at:
-          - 3697
-          - 2615
-        size:
-          - 500
-          - 30
-        facing: west
-      - room: ff_bedroom_3
-        type: desk
-        at:
-          - 3177
-          - 185
-        size:
-          - 1100
-          - 550
-        facing: west
-      - room: ff_bedroom_3
-        type: chair
-        at:
-          - 2645
-          - 495
-        size:
-          - 480
-          - 490
-        facing: east
-        model: models/classy/kansas-dining-chair-2033.glb
-      - room: ff_bedroom_3
-        type: rug
-        at:
-          - 1385
-          - 1185
-        size:
-          - 1650
-          - 2000
-        color: '#cfc3ae'
       - room: ff_bedroom_3
         type: ac
         at:

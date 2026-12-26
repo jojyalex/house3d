@@ -89,17 +89,6 @@ models:
     uniform: true
     color_slots: []
 library:
-  classy/hazel-chest-of-drawyer:
-    name: Hazel Chest Of Drawers
-    category: storage
-    type: sideboard
-    collection: classy
-    file: models/classy/hazel-chest-of-drawyer.glb
-    size:
-      - 1200
-      - 550
-    height: 800
-    color_slots: []
   classy/hazel-shelf-2080:
     name: Hazel Shelf
     category: storage
@@ -729,21 +718,6 @@ library:
     tags:
       - bedroom
       - oak
-  custom/barnley_bunk_bed:
-    name: Barnley Single over Queen Storage Bunk Bed
-    category: bedroom
-    type: bunk_bed
-    collection: custom
-    file: models/custom/barnley_bunk_bed.glb
-    size:
-      - 1981
-      - 1649
-    height: 1722
-    fit: none
-    tags:
-      - bedroom
-      - kids
-      - walnut
   custom/boys_bed_sage:
     name: Oak Single Bed - Sage
     category: bedroom
@@ -1256,6 +1230,199 @@ library:
     tags:
       - bedroom
       - master
+  custom/girls_vanity:
+    name: Double Dressing Table with Arched Mirrors
+    category: bedroom
+    type: desk
+    collection: custom
+    file: models/custom/girls_vanity.glb
+    size:
+      - 1400
+      - 450
+    height: 1660
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd9a8'
+        distance: 1.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3
+        color: '#ffd9a8'
+        distance: 1.6
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_stool:
+    name: Scalloped Boucle Stool
+    category: seating
+    type: stool
+    collection: custom
+    file: models/custom/girls_stool.glb
+    size:
+      - 407
+      - 407
+    height: 462
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_bunk_bed:
+    name: Barnley Bunk Bed - Rose and Lilac Bedding
+    category: bedroom
+    type: bunk_bed
+    collection: custom
+    file: models/custom/girls_bunk_bed.glb
+    size:
+      - 1981
+      - 1649
+    height: 1722
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_bookcase:
+    name: Scalloped Bookcase
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/girls_bookcase.glb
+    size:
+      - 840
+      - 300
+    height: 1024
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffc98a'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_shell_chair:
+    name: Scallop Shell Armchair
+    category: armchairs
+    type: armchair
+    collection: custom
+    file: models/custom/girls_shell_chair.glb
+    size:
+      - 762
+      - 778
+    height: 825
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_petal_table:
+    name: Petal Side Table
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/girls_petal_table.glb
+    size:
+      - 395
+      - 422
+    height: 552
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_rug:
+    name: Round Flower Rug
+    category: rugs
+    type: rug
+    collection: custom
+    file: models/custom/girls_rug.glb
+    size:
+      - 1473
+      - 1500
+    height: 28
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_butterflies:
+    name: Paper Butterflies
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/girls_butterflies.glb
+    size:
+      - 1014
+      - 41
+    height: 838
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_peg_rail:
+    name: Flower Peg Rail for Two
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/girls_peg_rail.glb
+    size:
+      - 816
+      - 95
+    height: 460
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_art_sun:
+    name: Arched Print - Sleeping Sun
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/girls_art_sun.glb
+    size:
+      - 438
+      - 22
+    height: 518
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - girls
+  custom/girls_art_moon:
+    name: Arched Print - Sleeping Moon
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/girls_art_moon.glb
+    size:
+      - 438
+      - 22
+    height: 518
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - girls
   custom/sound_panel_1200:
     name: Sound Panel 1200x2100
     category: decor

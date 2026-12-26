@@ -1,28 +1,24 @@
-# Furniture catalogue: maps a furniture `type` in glenwood_house.yaml to a glTF model.
-# Types without an entry (or whose file fails to load) fall back to the built-in procedural shape.
-# Any item in the house YAML can also set `model: models/foo.glb` directly, plus `materials:` overrides.
-#
-# models:
-#   sofa:
-#     file: models/sofa_3seat.glb      # path under app/public/
-#     fit: size                        # size (default): scale to the item's size from the house YAML; none: keep native size
-#     materials:                       # override by material name inside the .glb
-#       fabric: {color: '#8a7f72', roughness: 0.9}
-#     lights:                          # optional: real light at a named node in the model (lamps)
-#       bulb: {intensity: 3, color: '#ffd9a8', distance: 4}
 models:
   car:
     file: models/car.glb
     fit: size
-    rotate_y: 180               # this model's front faces -Z; the app expects +Z
-    color_slots: [Body_Color]   # the YAML `color` repaints only the body, not tyres or glass
+    rotate_y: 180
+    color_slots:
+      - Body_Color
   sofa:
     file: models/sofa.glb
-    color_slots: [GlamVelvetSofa_fabric_champagne, GlamVelvetSofa_fabric_navy, GlamVelvetSofa_fabric_gray, GlamVelvetSofa_fabric_black, GlamVelvetSofa_fabric_palepink]
+    color_slots:
+      - GlamVelvetSofa_fabric_champagne
+      - GlamVelvetSofa_fabric_navy
+      - GlamVelvetSofa_fabric_gray
+      - GlamVelvetSofa_fabric_black
+      - GlamVelvetSofa_fabric_palepink
   armchair:
     file: models/armchair.glb
     uniform: true
-    color_slots: ['fabric Mystere Mango Velvet', 'fabric Mystere Peacock Velvet']
+    color_slots:
+      - fabric Mystere Mango Velvet
+      - fabric Mystere Peacock Velvet
   chair:
     file: models/chair.glb
     uniform: true
@@ -44,24 +40,30 @@ models:
   fan:
     file: models/fan.glb
     uniform: true
-    y_offset: 2150              # hangs below the false ceiling
+    y_offset: 2150
     color_slots: []
   clock:
     file: models/clock.glb
     uniform: true
-    use_mount: true             # height comes from `mount:` in the house YAML
+    use_mount: true
     color_slots: []
   bed:
-    file: models/bed.glb          # Innerscene double bed with duvet and pillows (CC0)
-    color_slots: ['Original blue_fabric upholstery']   # a `color:` on a bed in the house YAML repaints the duvet
-    materials:                    # cozy warm palette instead of the model's teal and blue
-      'Original teal upholstery': {color: '#a58f78', roughness: 0.95}          # headboard
-      'Original blue_fabric upholstery': {color: '#d9cdb9', roughness: 0.97}   # duvet
-      'Original linen upholstery': {color: '#efe6d6', roughness: 0.95}         # pillows
+    file: models/bed.glb
+    color_slots:
+      - Original blue_fabric upholstery
+    materials:
+      Original teal upholstery:
+        color: '#a58f78'
+        roughness: 0.95
+      Original blue_fabric upholstery:
+        color: '#d9cdb9'
+        roughness: 0.97
+      Original linen upholstery:
+        color: '#efe6d6'
+        roughness: 0.95
   desk:
     file: models/desk.glb
     color_slots: []
-  # outdoor greenery (Poly Haven, CC0): one entry per plant type used in the `garden:` list
   shrub:
     file: models/shrub_02/shrub_02_1k.gltf
     uniform: true
@@ -86,5 +88,1372 @@ models:
     file: models/flower_gazania/flower_gazania_1k.gltf
     uniform: true
     color_slots: []
-
-# Credits: see public/models/CREDITS.md
+library:
+  classy/hazel-chest-of-drawyer:
+    name: Hazel Chest Of Drawers
+    category: storage
+    type: sideboard
+    collection: classy
+    file: models/classy/hazel-chest-of-drawyer.glb
+    size:
+      - 1200
+      - 550
+    height: 800
+    color_slots: []
+  classy/hazel-shelf-2080:
+    name: Hazel Shelf
+    category: storage
+    type: shelf
+    collection: classy
+    file: models/classy/hazel-shelf-2080.glb
+    size:
+      - 1200
+      - 350
+    height: 1800
+    color_slots: []
+  classy/oslo-bench-2093:
+    name: Oslo Bench
+    category: seating
+    type: bench
+    collection: classy
+    file: models/classy/oslo-bench-2093.glb
+    size:
+      - 1400
+      - 400
+    height: 430
+    color_slots: []
+  custom/concept_sofa_3:
+    name: Concept Curved Sofa 3 Seater
+    category: sofas
+    type: sofa
+    collection: custom
+    file: models/custom/concept_sofa_3.glb
+    size:
+      - 2390
+      - 980
+    height: 860
+    tags:
+      - concept wood art
+    color_slots:
+      - Fabric
+  custom/concept_sofa_2:
+    name: Concept Curved Sofa 2 Seater
+    category: sofas
+    type: sofa
+    collection: custom
+    file: models/custom/concept_sofa_2.glb
+    size:
+      - 1810
+      - 940
+    height: 860
+    tags:
+      - concept wood art
+    color_slots:
+      - Fabric
+  custom/concept_sofa_1:
+    name: Concept Curved Single Seater
+    category: armchairs
+    type: armchair
+    collection: custom
+    file: models/custom/concept_sofa_1.glb
+    size:
+      - 1190
+      - 1000
+    height: 860
+    tags:
+      - concept wood art
+    color_slots:
+      - Fabric
+  custom/concept_pouf:
+    name: Concept Puffy
+    category: seating
+    type: ottoman
+    collection: custom
+    file: models/custom/concept_pouf.glb
+    size:
+      - 620
+      - 620
+    height: 450
+    tags:
+      - concept wood art
+    color_slots:
+      - Fabric
+  custom/concept_teapoy:
+    name: Concept Round Teapoy
+    category: tables
+    type: coffee_table
+    collection: custom
+    file: models/custom/concept_teapoy.glb
+    size:
+      - 900
+      - 900
+    height: 364
+    tags:
+      - concept wood art
+    color_slots:
+      - Lacquer
+  custom/concept_dining_table:
+    name: Concept Wooden Dining Table 200x90
+    category: dining
+    type: dining_table
+    collection: custom
+    file: models/custom/concept_dining_table.glb
+    size:
+      - 2000
+      - 900
+    height: 760
+    tags:
+      - concept wood art
+    color_slots: []
+  custom/concept_dining_chair:
+    name: Concept Dining Chair
+    category: dining
+    type: chair
+    collection: custom
+    file: models/custom/concept_dining_chair.glb
+    size:
+      - 626
+      - 542
+    height: 800
+    tags:
+      - concept wood art
+    color_slots: []
+  custom/concept_swing_6ft:
+    name: Concept Swing 6 Feet
+    category: seating
+    type: swing
+    collection: custom
+    file: models/custom/concept_swing_6ft.glb
+    size:
+      - 1830
+      - 780
+    height: 2505
+    y_offset: 340
+    tags:
+      - concept wood art
+    color_slots: []
+  custom/concept_shoe_bench:
+    name: Sit-out Shoe Bench
+    category: storage
+    type: storage
+    collection: custom
+    file: models/custom/concept_shoe_bench.glb
+    size:
+      - 1600
+      - 424
+    height: 523
+    tags:
+      - sit-out
+    color_slots: []
+  custom/concept_slat_fence:
+    name: Timber Slat Fence Panel
+    category: decor
+    type: partition
+    collection: custom
+    file: models/custom/concept_slat_fence.glb
+    size:
+      - 2925
+      - 50
+    height: 1050
+    y_offset: 885
+    tags:
+      - sit-out
+    color_slots: []
+  custom/concept_wall_lamp:
+    name: Up-Down Wall Lamp
+    category: lighting
+    type: clock
+    collection: custom
+    file: models/custom/concept_wall_lamp.glb
+    size:
+      - 80
+      - 121
+    height: 220
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 14
+        distance: 2.2
+        room: true
+        beam: down
+      bulb1:
+        intensity: 14
+        distance: 2.2
+        room: true
+        beam: up
+    tags:
+      - sit-out
+    color_slots: []
+  custom/concept_step_edge:
+    name: Lit Granite Step Edge
+    category: decor
+    type: jali
+    collection: custom
+    file: models/custom/concept_step_edge.glb
+    size:
+      - 4580
+      - 1240
+    height: 119
+    y_offset: -115
+    lights:
+      led0:
+        intensity: 2
+        color: '#ffb870'
+        distance: 1.4
+        room: true
+      led1:
+        intensity: 2
+        color: '#ffb870'
+        distance: 1.4
+        room: true
+      led2:
+        intensity: 2
+        color: '#ffb870'
+        distance: 1.4
+        room: true
+      led3:
+        intensity: 2
+        color: '#ffb870'
+        distance: 1.4
+        room: true
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_areca:
+    name: Areca Palm
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_areca.glb
+    size:
+      - 340
+      - 340
+    height: 1400
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_zz:
+    name: ZZ Plant
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_zz.glb
+    size:
+      - 300
+      - 300
+    height: 790
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_pothos:
+    name: Pothos
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_pothos.glb
+    size:
+      - 240
+      - 240
+    height: 280
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_fiddle_leaf:
+    name: Fiddle Leaf Fig
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_fiddle_leaf.glb
+    size:
+      - 340
+      - 340
+    height: 1240
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_peace_lily:
+    name: Peace Lily
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_peace_lily.glb
+    size:
+      - 280
+      - 280
+    height: 870
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_snake:
+    name: Snake Plant
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_snake.glb
+    size:
+      - 340
+      - 340
+    height: 980
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_monstera:
+    name: Monstera
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_monstera.glb
+    size:
+      - 360
+      - 360
+    height: 870
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_fern_stand:
+    name: Boston Fern on Stand
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_fern_stand.glb
+    size:
+      - 340
+      - 340
+    height: 700
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_string_pot:
+    name: Trailing Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_string_pot.glb
+    size:
+      - 200
+      - 200
+    height: 240
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_small_green:
+    name: Small Green Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_small_green.glb
+    size:
+      - 200
+      - 200
+    height: 260
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_hanging:
+    name: Hanging Fern Basket
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_hanging.glb
+    size:
+      - 260
+      - 260
+    height: 1113
+    fit: none
+    y_offset: 1735
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_trough_snake:
+    name: Trough with Snake Plant and Fern
+    category: decor
+    type: planter
+    collection: custom
+    file: models/custom/plant_trough_snake.glb
+    size:
+      - 620
+      - 260
+    height: 500
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/plant_trough_calathea:
+    name: Trough with Calathea and Fern
+    category: decor
+    type: planter
+    collection: custom
+    file: models/custom/plant_trough_calathea.glb
+    size:
+      - 620
+      - 260
+    height: 500
+    fit: none
+    tags:
+      - sit-out
+    color_slots: []
+  custom/hall_console:
+    name: Dining Console
+    category: storage
+    type: sideboard
+    collection: custom
+    file: models/custom/hall_console.glb
+    size:
+      - 2500
+      - 450
+    height: 1200
+    tags:
+      - dining
+    color_slots: []
+  custom/terrace_wicker_chair:
+    name: Round Wicker Tub Chair
+    category: armchairs
+    type: armchair
+    collection: custom
+    file: models/custom/terrace_wicker_chair.glb
+    size:
+      - 950
+      - 921
+    height: 865
+    tags:
+      - outdoor
+      - wicker
+    color_slots:
+      - Fabric
+  custom/terrace_wicker_table:
+    name: Wicker Table with Glass Top
+    category: tables
+    type: coffee_table
+    collection: custom
+    file: models/custom/terrace_wicker_table.glb
+    size:
+      - 621
+      - 621
+    height: 415
+    tags:
+      - outdoor
+      - wicker
+  custom/hall_art:
+    name: Abstract Arches Artwork 120x90
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/hall_art.glb
+    size:
+      - 1200
+      - 40
+    height: 900
+    use_mount: true
+    tags:
+      - hall
+  custom/hall_rug:
+    name: Contour Rug 280x230
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/hall_rug.glb
+    size:
+      - 2800
+      - 2300
+    height: 13
+    tags:
+      - hall
+  custom/hall_floor_lamp:
+    name: Slim Floor Lamp
+    category: lighting
+    type: floor_lamp
+    collection: custom
+    file: models/custom/hall_floor_lamp.glb
+    size:
+      - 384
+      - 384
+    height: 1604
+    lights:
+      bulb0:
+        intensity: 5
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 4
+        distance: 2.6
+        room: true
+        beam: up
+    tags:
+      - hall
+  custom/study_corner_desk:
+    name: Wall-hung Corner Desk with Decor
+    category: tables
+    type: desk
+    collection: custom
+    file: models/custom/study_corner_desk.glb
+    size:
+      - 620
+      - 1050
+    height: 426
+    fit: none
+    y_offset: 530
+    tags:
+      - study
+  custom/study_chair:
+    name: Linen Tub Chair (angled)
+    category: seating
+    type: chair
+    collection: custom
+    file: models/custom/study_chair.glb
+    size:
+      - 700
+      - 700
+    height: 817
+    fit: none
+    rotate_y: 63.4
+    color_slots:
+      - Fabric
+    tags:
+      - study
+  custom/study_mirror:
+    name: Round Oak Mirror
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/study_mirror.glb
+    size:
+      - 420
+      - 28
+    height: 420
+    use_mount: true
+    tags:
+      - study
+  custom/study_shelf:
+    name: Study Shelf with String of Pearls
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/study_shelf.glb
+    size:
+      - 574
+      - 214
+    height: 750
+    fit: none
+    use_mount: true
+    tags:
+      - study
+  custom/study_jute_rug:
+    name: Round Jute Rug 110
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/study_jute_rug.glb
+    size:
+      - 1100
+      - 1100
+    height: 12
+    tags:
+      - study
+  custom/oak_bed:
+    name: Oak Bed with Sage Bedding
+    category: bedroom
+    type: bed
+    collection: custom
+    file: models/custom/oak_bed.glb
+    size:
+      - 1741
+      - 2029
+    height: 1111
+    fit: none
+    tags:
+      - bedroom
+      - oak
+  custom/oak_side_table_l:
+    name: Oak Side Table with Brass Lamp (left)
+    category: bedroom
+    type: night_table
+    collection: custom
+    file: models/custom/oak_side_table_l.glb
+    size:
+      - 350
+      - 404
+    height: 918
+    fit: none
+    lights:
+      bulb0:
+        intensity: 5
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - oak
+  custom/oak_side_table_r:
+    name: Oak Side Table with Brass Lamp and Vase (right)
+    category: bedroom
+    type: night_table
+    collection: custom
+    file: models/custom/oak_side_table_r.glb
+    size:
+      - 350
+      - 404
+    height: 918
+    fit: none
+    lights:
+      bulb0:
+        intensity: 5
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - oak
+  custom/sisal_rug:
+    name: Woven Sisal Rug 170x250
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/sisal_rug.glb
+    size:
+      - 1700
+      - 2500
+    height: 14
+    tags:
+      - bedroom
+      - oak
+  custom/barnley_bunk_bed:
+    name: Barnley Single over Queen Storage Bunk Bed
+    category: bedroom
+    type: bunk_bed
+    collection: custom
+    file: models/custom/barnley_bunk_bed.glb
+    size:
+      - 1981
+      - 1649
+    height: 1722
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - walnut
+  custom/boys_bed_sage:
+    name: Oak Single Bed - Sage
+    category: bedroom
+    type: bed
+    collection: custom
+    file: models/custom/boys_bed_sage.glb
+    size:
+      - 1016
+      - 1990
+    height: 1100
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_bed_navy:
+    name: Oak Single Bed - Navy
+    category: bedroom
+    type: bed
+    collection: custom
+    file: models/custom/boys_bed_navy.glb
+    size:
+      - 1009
+      - 1990
+    height: 1100
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_side_table:
+    name: Oak Side Table with Ceramic Lamp
+    category: bedroom
+    type: night_table
+    collection: custom
+    file: models/custom/boys_side_table.glb
+    size:
+      - 431
+      - 379
+    height: 872
+    fit: none
+    lights:
+      bulb0:
+        intensity: 5
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: up
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_desk:
+    name: Wall-hung Study Desk for Two
+    category: tables
+    type: desk
+    collection: custom
+    file: models/custom/boys_desk.glb
+    size:
+      - 2780
+      - 550
+    height: 634
+    fit: none
+    y_offset: 620
+    lights:
+      bulb0:
+        intensity: 4
+        color: '#ffdcae'
+        distance: 1.4
+        room: true
+        beam: down
+      bulb1:
+        intensity: 4
+        color: '#ffdcae'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_shelves_r:
+    name: Study Shelves and Pegboard (right of window)
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/boys_shelves_r.glb
+    size:
+      - 474
+      - 300
+    height: 1136
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_shelves_l:
+    name: Study Shelves and Pegboard (left of window)
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/boys_shelves_l.glb
+    size:
+      - 360
+      - 261
+    height: 1145
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_bookcase:
+    name: Narrow Oak Bookcase with Trophies
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/boys_bookcase.glb
+    size:
+      - 300
+      - 300
+    height: 2050
+    fit: none
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/boys_chair:
+    name: Upholstered Swivel Chair
+    category: seating
+    type: chair
+    collection: custom
+    file: models/custom/boys_chair.glb
+    size:
+      - 582
+      - 556
+    height: 873
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - bedroom
+      - kids
+      - oak
+  custom/hall1_library:
+    name: Oak Library Wall with Lit Shelves
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/hall1_library.glb
+    size:
+      - 2600
+      - 459
+    height: 2640
+    fit: none
+    lights:
+      bulb0:
+        intensity: 4
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 4
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+    tags:
+      - hall
+      - study
+      - oak
+  custom/hall1_desk:
+    name: Oak Study Desk for Two
+    category: tables
+    type: desk
+    collection: custom
+    file: models/custom/hall1_desk.glb
+    size:
+      - 2450
+      - 662
+    height: 1235
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+    tags:
+      - hall
+      - study
+      - oak
+  custom/hall1_reading_chair:
+    name: Oak Reading Chair
+    category: armchairs
+    type: armchair
+    collection: custom
+    file: models/custom/hall1_reading_chair.glb
+    size:
+      - 722
+      - 753
+    height: 955
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - hall
+      - study
+      - oak
+  custom/hall1_side_table:
+    name: Round Walnut Side Table
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/hall1_side_table.glb
+    size:
+      - 480
+      - 480
+    height: 602
+    fit: none
+    tags:
+      - hall
+      - walnut
+  custom/hall1_prints:
+    name: Pair of Botanical Prints
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/hall1_prints.glb
+    size:
+      - 990
+      - 22
+    height: 600
+    fit: none
+    use_mount: true
+    tags:
+      - hall
+      - study
+  custom/hall2_media_wall:
+    name: Media Wall with Travertine and Walnut Fins
+    category: storage
+    type: tv_unit
+    collection: custom
+    file: models/custom/hall2_media_wall.glb
+    size:
+      - 2600
+      - 397
+    height: 2640
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+    tags:
+      - hall
+      - tv
+      - walnut
+  custom/hall2_rug:
+    name: Contour Line Rug
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/hall2_rug.glb
+    size:
+      - 2200
+      - 2800
+    height: 15
+    tags:
+      - hall
+      - tv
+  custom/hall2_bean_bag:
+    name: Boucle Bean Bag
+    category: seating
+    type: bean_bag
+    collection: custom
+    file: models/custom/hall2_bean_bag.glb
+    size:
+      - 859
+      - 860
+    height: 799
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - hall
+      - tv
+  custom/boys_art_1:
+    name: Botanical Print - Sun and Moon
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/boys_art_1.glb
+    size:
+      - 500
+      - 28
+    height: 650
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+  custom/boys_art_2:
+    name: Botanical Print - Dark Leaf
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/boys_art_2.glb
+    size:
+      - 500
+      - 28
+    height: 650
+    fit: none
+    use_mount: true
+    tags:
+      - bedroom
+      - kids
+  custom/boys_sconce:
+    name: Brass Wall Light with Bell Glass
+    category: lighting
+    type: clock
+    collection: custom
+    file: models/custom/boys_sconce.glb
+    size:
+      - 132
+      - 174
+    height: 217
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 6
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: down
+      bulb1:
+        intensity: 1.5
+        color: '#ffc98a'
+        distance: 1.4
+        room: true
+        beam: up
+    tags:
+      - bedroom
+      - kids
+      - brass
+  custom/master_bed:
+    name: Channelled Bed with Walnut Wings
+    category: bedroom
+    type: bed
+    collection: custom
+    file: models/custom/master_bed.glb
+    size:
+      - 1680
+      - 2153
+    height: 1257
+    fit: none
+    tags:
+      - bedroom
+      - master
+  custom/master_night_left:
+    name: Floating Walnut Bedside Table - Vase
+    category: bedroom
+    type: night_table
+    collection: custom
+    file: models/custom/master_night_left.glb
+    size:
+      - 350
+      - 400
+    height: 607
+    fit: none
+    y_offset: 330
+    lights:
+      bulb0:
+        intensity: 2
+        color: '#ffc98a'
+        distance: 0.9
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - master
+  custom/master_night_right:
+    name: Floating Walnut Bedside Table - Books
+    category: bedroom
+    type: night_table
+    collection: custom
+    file: models/custom/master_night_right.glb
+    size:
+      - 350
+      - 400
+    height: 320
+    fit: none
+    y_offset: 330
+    lights:
+      bulb0:
+        intensity: 2
+        color: '#ffc98a'
+        distance: 0.9
+        room: true
+        beam: down
+    tags:
+      - bedroom
+      - master
+  custom/master_pendant:
+    name: Brass Globe Pendant
+    category: lighting
+    type: clock
+    collection: custom
+    file: models/custom/master_pendant.glb
+    size:
+      - 144
+      - 144
+    height: 1340
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 5
+        color: '#ffc98a'
+        distance: 1.8
+        room: true
+        beam: down
+      bulb1:
+        intensity: 2
+        color: '#ffc98a'
+        distance: 1.4
+        room: true
+        beam: up
+    tags:
+      - bedroom
+      - master
+  custom/master_rug:
+    name: Braided Jute Rug
+    category: rugs
+    type: rug
+    collection: custom
+    file: models/custom/master_rug.glb
+    size:
+      - 2260
+      - 1960
+    height: 17
+    fit: none
+    tags:
+      - bedroom
+      - master
+  custom/master_rocker:
+    name: Houndstooth Rocking Chair
+    category: armchairs
+    type: armchair
+    collection: custom
+    file: models/custom/master_rocker.glb
+    size:
+      - 801
+      - 956
+    height: 940
+    fit: none
+    tags:
+      - bedroom
+      - master
+      - concept wood art
+  custom/master_side_table:
+    name: Round Walnut and Brass Side Table
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/master_side_table.glb
+    size:
+      - 420
+      - 420
+    height: 600
+    fit: none
+    tags:
+      - bedroom
+      - master
+  custom/master_fig:
+    name: Fiddle Leaf Fig in Terracotta
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/master_fig.glb
+    size:
+      - 500
+      - 500
+    height: 1450
+    fit: none
+    tags:
+      - bedroom
+      - master
+  custom/sound_panel_1200:
+    name: Sound Panel 1200x2100
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_panel_1200.glb
+    size:
+      - 1200
+      - 60
+    height: 2100
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_panel_900:
+    name: Sound Panel 900x2100
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_panel_900.glb
+    size:
+      - 900
+      - 60
+    height: 2100
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_panel_650:
+    name: Sound Panel 650x2100
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_panel_650.glb
+    size:
+      - 650
+      - 60
+    height: 2100
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_panel_600:
+    name: Sound Panel 600x1200
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_panel_600.glb
+    size:
+      - 600
+      - 60
+    height: 1200
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_cloud:
+    name: Sound Panel - Ceiling 600x1800
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_cloud.glb
+    size:
+      - 600
+      - 1800
+    height: 160
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_panel_450:
+    name: Sound Panel 450x2100
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_panel_450.glb
+    size:
+      - 450
+      - 60
+    height: 2100
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/sound_cloud_large:
+    name: Sound Panel - Ceiling 1200x2400
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/sound_cloud_large.glb
+    size:
+      - 1200
+      - 2400
+    height: 160
+    fit: none
+    use_mount: true
+    tags:
+      - theatre
+      - acoustic
+      - existing
+  custom/site_fan:
+    name: Ceiling Fan - Ivory 3 Blade 1200
+    category: lighting
+    type: fan
+    collection: custom
+    file: models/custom/site_fan.glb
+    size:
+      - 1200
+      - 1200
+    height: 370
+    fit: none
+    keep_origin: true
+    y_offset: 2480
+    tags:
+      - fan
+      - existing
+  custom/site_wall_fan:
+    name: Wall Fan - White Caged 450
+    category: lighting
+    type: clock
+    collection: custom
+    file: models/custom/site_wall_fan.glb
+    size:
+      - 466
+      - 348
+    height: 473
+    fit: none
+    use_mount: true
+    tags:
+      - fan
+      - existing
+  custom/boys_rug:
+    name: Striped Flat-weave Rug 160x230
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/boys_rug.glb
+    size:
+      - 1600
+      - 2300
+    height: 12
+    fit: none
+    tags:
+      - bedroom
+      - kids
+  custom/vetra_sofa_3:
+    name: Vetra 3 Seater Leather Sofa - Olive
+    category: seating
+    type: sofa
+    collection: custom
+    file: models/custom/vetra_sofa_3.glb
+    size:
+      - 2320
+      - 940
+    height: 880
+    fit: none
+    tags:
+      - living
+      - leather
+      - olive
+  custom/atticus_recliner:
+    name: Atticus Motorized Swivel Recliner - Shitake Beige
+    category: seating
+    type: recliner
+    collection: custom
+    file: models/custom/atticus_recliner.glb
+    size:
+      - 1035
+      - 840
+    height: 1010
+    fit: none
+    tags:
+      - living
+      - fabric
+      - beige
+  custom/plant_areca_small:
+    name: Areca Palm (small)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/plant_areca.glb
+    size:
+      - 400
+      - 400
+    height: 950
+    uniform: true
+    tags:
+      - bedroom
+    color_slots: []

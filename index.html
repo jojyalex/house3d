@@ -4,20 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>Glenwood House</title>
-  <script type="module" crossorigin src="./assets/index-BRqPCurX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-TgQiUGte.css">
+<title>Amjad</title>
+<style>#editLink,#editBtn,#photoBtn{display:none!important}</style>
+<script>{const u=new URL(location.href);if(u.searchParams.get('layout')!=='amjad'){u.searchParams.set('layout','amjad');history.replaceState(null,'',u)}}</script>
+  <script type="module" crossorigin src="./assets/main-BbdxGKKW.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/layouts-Dz3e1iIz.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DJFrIEb6.css">
 </head>
 <body>
 <canvas id="c"></canvas>
-<div id="hud" class="card"><b>Glenwood House</b><div id="room">Street</div></div>
-<div id="help" class="card">Click to look around (<kbd>Esc</kbd> releases) · <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk · <kbd>Shift</kbd> run · <kbd>F</kbd> fly (<kbd>E</kbd>/<kbd>Q</kbd>) · <kbd>L</kbd> room lights</div>
+<div id="hud" class="card"><b id="hudName">House</b><div id="room">Street</div><a id="editLink" href="editor.html">✎ Open in editor</a></div>
+<div id="help" class="card">Click to look around (<kbd>Esc</kbd> releases) · <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk · <kbd>Shift</kbd> run · <kbd>F</kbd> fly (<kbd>E</kbd>/<kbd>Q</kbd>) · <kbd>L</kbd> room lights · <kbd>T</kbd> move the bedroom TV</div>
 <div id="touchHelp" class="card">Left thumb: walk · Turn your phone to look around · Right thumb: fine-tune the view</div>
 <button id="menuBtn" class="fab" aria-label="Menu">☰</button>
 <button id="gyroBtn" class="fab" aria-label="Gyroscope look">🧭 Gyro off</button>
 <div id="joyBase"><div id="joyKnob"></div></div>
 <div id="panel" class="card">
+  <h3>Layout / theme</h3>
+  <div id="layoutRow"><select id="layoutSel"><option>Loading…</option></select><button id="editBtn" class="btn" title="Open this layout in the editor">✎ Edit</button></div>
   <h3>Go to</h3><div id="tp"></div>
+  <button id="photoBtn" class="btn wide" title="Render this view with Blender Cycles on the server">📷 Photo render</button>
+  <button id="tvBtn" class="btn wide" title="Swing the bedroom TV on its wall arm (T)" style="display:none">📺 Move TV</button>
   <h3>Time of day <span id="timeV"></span></h3>
   <input type="range" id="time" min="5" max="20" step="0.25" value="9.5">
   <h3>Options</h3>
@@ -26,9 +33,23 @@
   <label class="row"><input type="checkbox" id="tFurn" checked> Furniture</label>
   <label class="row"><input type="checkbox" id="tShadow" checked> Shadows</label>
   <label class="row"><input type="checkbox" id="tBloom" checked> Glow</label>
+  <label class="row"><input type="checkbox" id="tAO" checked> Ambient occlusion</label>
   <label class="row"><input type="checkbox" id="tFly"> Fly mode</label>
   <label class="row">Quality <select id="q"><option value="mid">Balanced</option><option value="lo">Fast</option><option value="hi">High</option></select></label>
 </div>
 <div id="load">Building the house…</div>
+<div id="switching">Building the new theme…</div>
+<div id="photoDlg" class="dlg"><div class="dlgBox card">
+  <div class="dlgHead"><b>Photo render</b><button id="photoClose" class="btn">✕</button></div>
+  <p class="mute">Renders exactly what you see now with Blender Cycles (path tracing, denoised). The first render of a layout takes a few minutes; interiors need more samples than exteriors.</p>
+  <div class="dlgRow"><label>Size <select id="photoRes"><option value="1280x720">1280 × 720</option><option value="1600x900" selected>1600 × 900</option><option value="1920x1080">1920 × 1080</option><option value="2560x1440">2560 × 1440</option></select></label>
+  <label>Samples <select id="photoSamples"><option value="64">64 (fast)</option><option value="128" selected>128</option><option value="256">256 (clean)</option><option value="512">512</option></select></label>
+  </div>
+  <div class="dlgRow"><label>Exposure <input type="range" id="photoExp" min="-3" max="2" step="0.25" value="-0.5" style="width:120px"> <span id="photoExpV">-0.5</span></label>
+  <label>Room lights <input type="range" id="photoLights" min="0.1" max="3" step="0.1" value="1" style="width:120px"> <span id="photoLightsV">1.0×</span></label>
+  <button id="photoGo" class="btn accent">Render</button></div>
+  <div class="barWrap"><div id="photoBar"></div></div><div id="photoStatus" class="mute">Ready</div>
+  <img id="photoImg" alt="render"><a id="photoDl" class="btn" download="render.png">Download PNG</a>
+</div></div>
 </body>
 </html>

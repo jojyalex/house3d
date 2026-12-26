@@ -89,17 +89,6 @@ models:
     uniform: true
     color_slots: []
 library:
-  classy/hazel-shelf-2080:
-    name: Hazel Shelf
-    category: storage
-    type: shelf
-    collection: classy
-    file: models/classy/hazel-shelf-2080.glb
-    size:
-      - 1200
-      - 350
-    height: 1800
-    color_slots: []
   classy/oslo-bench-2093:
     name: Oslo Bench
     category: seating
@@ -111,76 +100,6 @@ library:
       - 400
     height: 430
     color_slots: []
-  custom/concept_sofa_3:
-    name: Concept Curved Sofa 3 Seater
-    category: sofas
-    type: sofa
-    collection: custom
-    file: models/custom/concept_sofa_3.glb
-    size:
-      - 2390
-      - 980
-    height: 860
-    tags:
-      - concept wood art
-    color_slots:
-      - Fabric
-  custom/concept_sofa_2:
-    name: Concept Curved Sofa 2 Seater
-    category: sofas
-    type: sofa
-    collection: custom
-    file: models/custom/concept_sofa_2.glb
-    size:
-      - 1810
-      - 940
-    height: 860
-    tags:
-      - concept wood art
-    color_slots:
-      - Fabric
-  custom/concept_sofa_1:
-    name: Concept Curved Single Seater
-    category: armchairs
-    type: armchair
-    collection: custom
-    file: models/custom/concept_sofa_1.glb
-    size:
-      - 1190
-      - 1000
-    height: 860
-    tags:
-      - concept wood art
-    color_slots:
-      - Fabric
-  custom/concept_pouf:
-    name: Concept Puffy
-    category: seating
-    type: ottoman
-    collection: custom
-    file: models/custom/concept_pouf.glb
-    size:
-      - 620
-      - 620
-    height: 450
-    tags:
-      - concept wood art
-    color_slots:
-      - Fabric
-  custom/concept_teapoy:
-    name: Concept Round Teapoy
-    category: tables
-    type: coffee_table
-    collection: custom
-    file: models/custom/concept_teapoy.glb
-    size:
-      - 900
-      - 900
-    height: 364
-    tags:
-      - concept wood art
-    color_slots:
-      - Lacquer
   custom/concept_dining_table:
     name: Concept Wooden Dining Table 200x90
     category: dining
@@ -207,17 +126,30 @@ library:
     tags:
       - concept wood art
     color_slots: []
-  custom/concept_swing_6ft:
-    name: Concept Swing 6 Feet
+  custom/concept_dining_chair_green:
+    name: Concept Dining Chair - Dark Green Seat
+    category: dining
+    type: chair
+    collection: custom
+    file: models/custom/concept_dining_chair_green.glb
+    size:
+      - 626
+      - 542
+    height: 800
+    tags:
+      - concept wood art
+    color_slots: []
+  custom/concept_swing_6ft_high:
+    name: Concept Swing 6 Feet - High Seat
     category: seating
     type: swing
     collection: custom
-    file: models/custom/concept_swing_6ft.glb
+    file: models/custom/concept_swing_6ft_high.glb
     size:
       - 1830
       - 780
-    height: 2505
-    y_offset: 340
+    height: 2255
+    y_offset: 590
     tags:
       - concept wood art
     color_slots: []
@@ -333,22 +265,6 @@ library:
       - 500
       - 500
     height: 2660
-    fit: none
-    keep_origin: true
-    use_mount: true
-    tags:
-      - garden
-    color_slots: []
-  custom/gp_youngpalm_cream:
-    name: Young Palm in Cream Banded Pot
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/gp_youngpalm_cream.glb
-    size:
-      - 500
-      - 500
-    height: 1292
     fit: none
     keep_origin: true
     use_mount: true
@@ -531,32 +447,16 @@ library:
     tags:
       - garden
     color_slots: []
-  custom/gp_alocasia_damask:
-    name: Alocasia in Cream Damask Pot
+  custom/gp_snake_marble:
+    name: Snake Plant in White Marble Pot
     category: decor
     type: plant
     collection: custom
-    file: models/custom/gp_alocasia_damask.glb
+    file: models/custom/gp_snake_marble.glb
     size:
-      - 500
-      - 500
-    height: 639
-    fit: none
-    keep_origin: true
-    use_mount: true
-    tags:
-      - garden
-    color_slots: []
-  custom/gp_birkin_mint:
-    name: Birkin in Mint Leaf Pot
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/gp_birkin_mint.glb
-    size:
-      - 500
-      - 425
-    height: 481
+      - 313
+      - 305
+    height: 790
     fit: none
     keep_origin: true
     use_mount: true
@@ -1116,54 +1016,6 @@ library:
     tags:
       - outdoor
       - wicker
-  custom/hall_art:
-    name: Abstract Arches Artwork 120x90
-    category: decor
-    type: clock
-    collection: custom
-    file: models/custom/hall_art.glb
-    size:
-      - 1200
-      - 40
-    height: 900
-    use_mount: true
-    tags:
-      - hall
-  custom/hall_rug:
-    name: Contour Rug 280x230
-    category: decor
-    type: rug
-    collection: custom
-    file: models/custom/hall_rug.glb
-    size:
-      - 2800
-      - 2300
-    height: 13
-    tags:
-      - hall
-  custom/hall_floor_lamp:
-    name: Slim Floor Lamp
-    category: lighting
-    type: floor_lamp
-    collection: custom
-    file: models/custom/hall_floor_lamp.glb
-    size:
-      - 384
-      - 384
-    height: 1604
-    lights:
-      bulb0:
-        intensity: 5
-        distance: 2.6
-        room: true
-        beam: down
-      bulb1:
-        intensity: 4
-        distance: 2.6
-        room: true
-        beam: up
-    tags:
-      - hall
   custom/study_corner_desk:
     name: Wall-hung Corner Desk with Decor
     category: tables
@@ -1670,15 +1522,1099 @@ library:
     use_mount: true
     tags:
       - hall
-  custom/hall2_sage_tv_wall:
-    name: Sage and Oak Floating TV Wall
+  custom/atelier_mural:
+    name: Backwater Garden Mural 2950x2700
+    category: decor
+    type: feature_wall
+    collection: custom
+    file: models/custom/atelier_mural.glb
+    size:
+      - 2950
+      - 7
+    height: 2700
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_artwork_frame:
+    name: Protected Frame with Picture Light
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/atelier_artwork_frame.glb
+    size:
+      - 760
+      - 189
+    height: 1009
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 2.2
+        color: '#ffe6c4'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - art
+      - studio
+  custom/atelier_table:
+    name: Seated Drawing Table with Tilting Board
+    category: tables
+    type: desk
+    collection: custom
+    file: models/custom/atelier_table.glb
+    size:
+      - 1250
+      - 650
+    height: 1332
+    fit: none
+    lights:
+      bulb0:
+        intensity: 2.6
+        color: '#fff4e2'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - art
+      - studio
+  custom/atelier_chair:
+    name: Swivel Armchair - Marigold
+    category: seating
+    type: chair
+    collection: custom
+    file: models/custom/atelier_chair.glb
+    size:
+      - 632
+      - 574
+    height: 965
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_easel:
+    name: Studio Easel with Canvas
+    category: decor
+    type: partition
+    collection: custom
+    file: models/custom/atelier_easel.glb
+    size:
+      - 544
+      - 570
+    height: 1639
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_paper_chest:
+    name: Flat File Paper Chest - Sage
+    category: storage
+    type: storage
+    collection: custom
+    file: models/custom/atelier_paper_chest.glb
+    size:
+      - 820
+      - 448
+    height: 1024
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_colour_shelf:
+    name: Pigment Shelf with Reference Cards
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/atelier_colour_shelf.glb
+    size:
+      - 1250
+      - 150
+    height: 586
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.4
+        color: '#ffeccf'
+        distance: 1.4
+        room: true
+        beam: down
+      bulb1:
+        intensity: 1.4
+        color: '#ffeccf'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - art
+      - studio
+  custom/atelier_trolley:
+    name: Paint Trolley - Sage and Brass
+    category: storage
+    type: storage
+    collection: custom
+    file: models/custom/atelier_trolley.glb
+    size:
+      - 408
+      - 394
+    height: 913
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_bench:
+    name: Organ Bench - Sage
+    category: seating
+    type: bench
+    collection: custom
+    file: models/custom/atelier_bench.glb
+    size:
+      - 840
+      - 340
+    height: 491
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/atelier_book_nook:
+    name: Low Art Bookcase
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/atelier_book_nook.glb
+    size:
+      - 550
+      - 298
+    height: 997
+    fit: none
+    tags:
+      - art
+      - studio
+  custom/bath_boys_mirror:
+    name: Eclipse Mirror Tower - Black
+    category: decor
+    type: mirror
+    collection: custom
+    file: models/custom/bath_boys_mirror.glb
+    size:
+      - 817
+      - 162
+    height: 1723
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.2
+        color: '#ffe6c6'
+        distance: 2.4
+        room: true
+      bulb1:
+        intensity: 0.8
+        color: '#ffe6c6'
+        distance: 2.2
+        room: true
+      bulb2:
+        intensity: 0.5
+        color: '#ffe6c6'
+        distance: 0.9
+        room: true
+    tags:
+      - bathroom
+  custom/bath_boys_vanity:
+    name: Floating Vanity - Black
+    category: storage
+    type: basin
+    collection: custom
+    file: models/custom/bath_boys_vanity.glb
+    size:
+      - 1160
+      - 476
+    height: 745
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffe6c6'
+        distance: 1.3
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_boys_shower:
+    name: Walk-in Shower - Black
+    category: decor
+    type: shower
+    collection: custom
+    file: models/custom/bath_boys_shower.glb
+    size:
+      - 1264
+      - 1002
+    height: 2204
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_boys_wc:
+    name: Wall-hung WC - Black
+    category: decor
+    type: wc
+    collection: custom
+    file: models/custom/bath_boys_wc.glb
+    size:
+      - 678
+      - 535
+    height: 997
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_boys_ledge:
+    name: Teak Towel Shelf and Ledge Set - Black
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_boys_ledge.glb
+    size:
+      - 1178
+      - 382
+    height: 674
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1
+        color: '#ffe6c6'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_boys_towels:
+    name: Towel Rail and Hooks - Black
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_boys_towels.glb
+    size:
+      - 744
+      - 102
+    height: 1141
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_master_mirror:
+    name: Sunburst Mirror Tower - Brass
+    category: decor
+    type: mirror
+    collection: custom
+    file: models/custom/bath_master_mirror.glb
+    size:
+      - 838
+      - 191
+    height: 1723
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.2
+        color: '#ffe6c6'
+        distance: 2.4
+        room: true
+      bulb1:
+        intensity: 0.8
+        color: '#ffe6c6'
+        distance: 2.2
+        room: true
+      bulb2:
+        intensity: 0.5
+        color: '#ffe6c6'
+        distance: 0.9
+        room: true
+    tags:
+      - bathroom
+  custom/bath_master_vanity:
+    name: Floating Vanity - Brass
+    category: storage
+    type: basin
+    collection: custom
+    file: models/custom/bath_master_vanity.glb
+    size:
+      - 1112
+      - 476
+    height: 745
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffe6c6'
+        distance: 1.3
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_master_shower:
+    name: Walk-in Shower - Brass
+    category: decor
+    type: shower
+    collection: custom
+    file: models/custom/bath_master_shower.glb
+    size:
+      - 1264
+      - 1002
+    height: 2204
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_master_wc:
+    name: Wall-hung WC - Brass
+    category: decor
+    type: wc
+    collection: custom
+    file: models/custom/bath_master_wc.glb
+    size:
+      - 678
+      - 535
+    height: 997
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_master_ledge:
+    name: Teak Towel Shelf and Ledge Set - Brass
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_master_ledge.glb
+    size:
+      - 1205
+      - 372
+    height: 674
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1
+        color: '#ffe6c6'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_master_towels:
+    name: Towel Rail and Hooks - Brass
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_master_towels.glb
+    size:
+      - 744
+      - 102
+    height: 1141
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_twins_mirror:
+    name: Bloom Mirror Tower - Rose Brass
+    category: decor
+    type: mirror
+    collection: custom
+    file: models/custom/bath_twins_mirror.glb
+    size:
+      - 645
+      - 177
+    height: 1723
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.2
+        color: '#ffe6c6'
+        distance: 2.4
+        room: true
+      bulb1:
+        intensity: 0.8
+        color: '#ffe6c6'
+        distance: 2.2
+        room: true
+      bulb2:
+        intensity: 0.5
+        color: '#ffe6c6'
+        distance: 0.9
+        room: true
+    tags:
+      - bathroom
+  custom/bath_twins_vanity:
+    name: Floating Vanity - Rose Brass
+    category: storage
+    type: basin
+    collection: custom
+    file: models/custom/bath_twins_vanity.glb
+    size:
+      - 932
+      - 456
+    height: 745
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffe6c6'
+        distance: 1.3
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_twins_shower:
+    name: Walk-in Shower - Rose Brass
+    category: decor
+    type: shower
+    collection: custom
+    file: models/custom/bath_twins_shower.glb
+    size:
+      - 1264
+      - 942
+    height: 2204
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_twins_wc:
+    name: Wall-hung WC - Rose Brass
+    category: decor
+    type: wc
+    collection: custom
+    file: models/custom/bath_twins_wc.glb
+    size:
+      - 578
+      - 535
+    height: 997
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_twins_ledge:
+    name: Teak Towel Shelf and Ledge Set - Rose Brass
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_twins_ledge.glb
+    size:
+      - 620
+      - 327
+    height: 674
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1
+        color: '#ffe6c6'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_twins_towels:
+    name: Towel Rail and Hooks - Rose Brass
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_twins_towels.glb
+    size:
+      - 584
+      - 102
+    height: 1021
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_mother_mirror:
+    name: Lotus Mirror Tower - Nickel
+    category: decor
+    type: mirror
+    collection: custom
+    file: models/custom/bath_mother_mirror.glb
+    size:
+      - 672
+      - 297
+    height: 1723
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.2
+        color: '#ffe6c6'
+        distance: 2.4
+        room: true
+      bulb1:
+        intensity: 0.8
+        color: '#ffe6c6'
+        distance: 2.2
+        room: true
+      bulb2:
+        intensity: 0.5
+        color: '#ffe6c6'
+        distance: 0.9
+        room: true
+    tags:
+      - bathroom
+  custom/bath_mother_vanity:
+    name: Floating Vanity - Nickel
+    category: storage
+    type: basin
+    collection: custom
+    file: models/custom/bath_mother_vanity.glb
+    size:
+      - 932
+      - 456
+    height: 745
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffe6c6'
+        distance: 1.3
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_mother_shower:
+    name: Walk-in Shower - Nickel
+    category: decor
+    type: shower
+    collection: custom
+    file: models/custom/bath_mother_shower.glb
+    size:
+      - 1264
+      - 942
+    height: 2204
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_mother_wc:
+    name: Wall-hung WC - Nickel
+    category: decor
+    type: wc
+    collection: custom
+    file: models/custom/bath_mother_wc.glb
+    size:
+      - 666
+      - 678
+    height: 957
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_mother_ledge:
+    name: Teak Towel Shelf and Ledge Set - Nickel
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_mother_ledge.glb
+    size:
+      - 620
+      - 301
+    height: 674
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1
+        color: '#ffe6c6'
+        distance: 1.4
+        room: true
+        beam: down
+    tags:
+      - bathroom
+  custom/bath_mother_towels:
+    name: Towel Rail and Hooks - Nickel
+    category: storage
+    type: shelf
+    collection: custom
+    file: models/custom/bath_mother_towels.glb
+    size:
+      - 584
+      - 102
+    height: 1141
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_boys_stool:
+    name: Slatted Teak Stool
+    category: decor
+    type: stool
+    collection: custom
+    file: models/custom/bath_boys_stool.glb
+    size:
+      - 440
+      - 284
+    height: 589
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_master_stool:
+    name: Slatted Teak Stool - Brass Pump
+    category: decor
+    type: stool
+    collection: custom
+    file: models/custom/bath_master_stool.glb
+    size:
+      - 440
+      - 284
+    height: 589
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_twins_step:
+    name: Two-step Stool for Children
+    category: decor
+    type: stool
+    collection: custom
+    file: models/custom/bath_twins_step.glb
+    size:
+      - 410
+      - 340
+    height: 340
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_basket:
+    name: Laundry Basket
+    category: decor
+    type: basket
+    collection: custom
+    file: models/custom/bath_basket.glb
+    size:
+      - 483
+      - 415
+    height: 520
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_mat_sand:
+    name: Bath Mat - Sand
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/bath_mat_sand.glb
+    size:
+      - 800
+      - 500
+    height: 13
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_mat_blush:
+    name: Bath Mat - Blush
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/bath_mat_blush.glb
+    size:
+      - 700
+      - 450
+    height: 13
+    fit: none
+    tags:
+      - bathroom
+  custom/bath_wash_wc:
+    name: Wall-hung WC - Washroom
+    category: decor
+    type: wc
+    collection: custom
+    file: models/custom/bath_wash_wc.glb
+    size:
+      - 678
+      - 535
+    height: 967
+    fit: none
+    use_mount: true
+    tags:
+      - bathroom
+  custom/bath_wash_basin:
+    name: Slim Hand Basin with Round Lit Mirror
+    category: decor
+    type: basin
+    collection: custom
+    file: models/custom/bath_wash_basin.glb
+    size:
+      - 758
+      - 250
+    height: 1055
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.5
+        color: '#ffe6c6'
+        distance: 1.8
+        room: true
+    tags:
+      - bathroom
+  custom/dining_table_setting:
+    name: Table Setting for Six with Fruit Basket
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/dining_table_setting.glb
+    size:
+      - 1724
+      - 860
+    height: 290
+    fit: none
+    use_mount: true
+    tags:
+      - dining
+  custom/dining_console_styling:
+    name: Console Styling - Picture
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/dining_console_styling.glb
+    size:
+      - 2559
+      - 390
+    height: 1055
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 1.8
+        color: '#ffcf98'
+        distance: 2
+        room: true
+      led0:
+        intensity: 0.7
+        color: '#ffd2a0'
+        distance: 1.4
+        room: true
+    tags:
+      - dining
+  custom/hall_fluted_wall_lift:
+    name: Fluted Teak Hall Wall with Lift Doorway
+    category: decor
+    type: feature_wall
+    collection: custom
+    file: models/custom/hall_fluted_wall_lift.glb
+    size:
+      - 5618
+      - 50
+    height: 2664
+    fit: none
+    tags:
+      - dining
+  custom/wash_stone_vanity:
+    name: Stone Wash Nook with Halo Mirror
+    category: storage
+    type: basin
+    collection: custom
+    file: models/custom/wash_stone_vanity.glb
+    size:
+      - 880
+      - 450
+    height: 2435
+    fit: none
+    lights:
+      bulb0:
+        intensity: 0.7
+        color: '#ff9a48'
+        distance: 1.5
+        room: true
+      bulb1:
+        intensity: 0.7
+        color: '#ff9a48'
+        distance: 1.5
+        room: true
+      led0:
+        intensity: 0.7
+        color: '#ffc890'
+        distance: 1.3
+        room: true
+      led1:
+        intensity: 0.8
+        color: '#ffc890'
+        distance: 1.5
+        room: true
+      led2:
+        intensity: 0.8
+        color: '#ffae60'
+        distance: 1
+        room: true
+      led3:
+        intensity: 0.45
+        color: '#ffc890'
+        distance: 1
+        room: true
+      led4:
+        intensity: 0.45
+        color: '#ffc890'
+        distance: 1
+        room: true
+      led5:
+        intensity: 0.5
+        color: '#ffc890'
+        distance: 1.1
+        room: true
+    tags:
+      - dining
+  custom/wash_mat:
+    name: Woven Wash Mat
+    category: rugs
+    type: rug
+    collection: custom
+    file: models/custom/wash_mat.glb
+    size:
+      - 720
+      - 420
+    height: 15
+    fit: none
+    tags:
+      - dining
+  custom/dining_ripple_partition:
+    name: Ripple Partition with Moon Niche
+    category: decor
+    type: partition
+    collection: custom
+    file: models/custom/dining_ripple_partition.glb
+    size:
+      - 851
+      - 221
+    height: 2750
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.8
+        room: true
+        beam: down
+      led0:
+        intensity: 1
+        color: '#ffbe78'
+        distance: 0.6
+        room: true
+    tags:
+      - dining
+  custom/formal_entrance_wall:
+    name: Entrance Wall - Raked Stone Disc and Console
+    category: decor
+    type: feature_wall
+    collection: custom
+    file: models/custom/formal_entrance_wall.glb
+    size:
+      - 1960
+      - 318
+    height: 2665
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3.4
+        color: '#ffd2a0'
+        distance: 2.8
+        room: true
+        beam: down
+      led0:
+        intensity: 1.7
+        color: '#ffbe78'
+        distance: 0.95
+        room: true
+      led1:
+        intensity: 1.7
+        color: '#ffbe78'
+        distance: 0.95
+        room: true
+      led2:
+        intensity: 1.7
+        color: '#ffbe78'
+        distance: 0.95
+        room: true
+      led3:
+        intensity: 1.7
+        color: '#ffbe78'
+        distance: 0.95
+        room: true
+      led4:
+        intensity: 0.5
+        color: '#ffbe78'
+        distance: 0.6
+        room: true
+      led5:
+        intensity: 0.7
+        color: '#ffbe78'
+        distance: 1.1
+        room: true
+    tags:
+      - living
+      - formal
+  custom/formal_slit_wall:
+    name: Clay Limewash Wall with Walnut Slit Frame
+    category: decor
+    type: feature_wall
+    collection: custom
+    file: models/custom/formal_slit_wall.glb
+    size:
+      - 2580
+      - 218
+    height: 2665
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.6
+        room: true
+        beam: down
+      led0:
+        intensity: 0.5
+        color: '#ffbe78'
+        distance: 0.9
+        room: true
+      led1:
+        intensity: 0.5
+        color: '#ffbe78'
+        distance: 0.9
+        room: true
+    tags:
+      - living
+      - formal
+  custom/formal_sofa:
+    name: Slim Linen Sofa on Walnut Platform 215
+    category: seating
+    type: sofa
+    collection: custom
+    file: models/custom/formal_sofa.glb
+    size:
+      - 2151
+      - 881
+    height: 839
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - living
+      - formal
+  custom/formal_tambour_chair:
+    name: Tambour Barrel Chair - Walnut and Boucle
+    category: seating
+    type: armchair
+    collection: custom
+    file: models/custom/formal_tambour_chair.glb
+    size:
+      - 724
+      - 697
+    height: 745
+    fit: none
+    color_slots:
+      - Boucle
+    tags:
+      - living
+      - formal
+  custom/formal_tables:
+    name: Nested Tables - Travertine and Walnut
+    category: tables
+    type: coffee_table
+    collection: custom
+    file: models/custom/formal_tables.glb
+    size:
+      - 1044
+      - 800
+    height: 799
+    fit: none
+    tags:
+      - living
+      - formal
+  custom/formal_rug:
+    name: Ivory Rug with Carved Ripples 228x220
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/formal_rug.glb
+    size:
+      - 2280
+      - 2200
+    height: 15
+    fit: none
+    tags:
+      - living
+      - formal
+  custom/formal_pendants:
+    name: Alabaster Pendant Trio
+    category: lighting
+    type: pendant
+    collection: custom
+    file: models/custom/formal_pendants.glb
+    size:
+      - 302
+      - 268
+    height: 1277
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 2.2
+        color: '#ffcf98'
+        distance: 2.6
+        room: true
+    tags:
+      - living
+      - formal
+  custom/formal_side_table:
+    name: Turned Walnut Side Table with Stone Top
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/formal_side_table.glb
+    size:
+      - 340
+      - 340
+    height: 506
+    fit: none
+    tags:
+      - living
+      - formal
+  custom/formal_olive:
+    name: Olive Tree in Stone Pot 190
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/formal_olive.glb
+    size:
+      - 657
+      - 637
+    height: 1914
+    fit: none
+    tags:
+      - living
+      - formal
+  custom/hall2_limewash_wall:
+    name: Slat and Sage Limewash TV Wall
     category: storage
     type: tv_unit
     collection: custom
-    file: models/custom/hall2_sage_tv_wall.glb
+    file: models/custom/hall2_limewash_wall.glb
     size:
       - 2600
-      - 420
+      - 398
     height: 2640
     fit: none
     lights:
@@ -1695,141 +2631,107 @@ library:
         room: true
         beam: down
       led0:
-        intensity: 1.6
-        color: '#ffc68a'
-        distance: 1.6
+        intensity: 1
+        color: '#ffbe78'
+        distance: 1.4
         room: true
       led1:
-        intensity: 1.6
-        color: '#ffc68a'
-        distance: 1.6
+        intensity: 1
+        color: '#ffbe78'
+        distance: 1.4
         room: true
     tags:
       - hall
-      - tv
       - sage
-  custom/hall2_gold_art:
-    name: Gold Vein Abstract 40x90
-    category: decor
-    type: clock
+  custom/hall2_slouch_ivory:
+    name: Slouched Bean Bag - Ivory Boucle
+    category: seating
+    type: bean_bag
     collection: custom
-    file: models/custom/hall2_gold_art.glb
+    file: models/custom/hall2_slouch_ivory.glb
     size:
-      - 400
-      - 28
-    height: 900
+      - 954
+      - 886
+    height: 712
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - hall
+      - sage
+  custom/hall2_slouch_sand:
+    name: Slouched Bean Bag - Sand Linen
+    category: seating
+    type: bean_bag
+    collection: custom
+    file: models/custom/hall2_slouch_sand.glb
+    size:
+      - 953
+      - 874
+    height: 744
+    fit: none
+    color_slots:
+      - Fabric
+    tags:
+      - hall
+      - sage
+  custom/hall2_round_oak:
+    name: Round Oak Coffee Table 80
+    category: tables
+    type: coffee_table
+    collection: custom
+    file: models/custom/hall2_round_oak.glb
+    size:
+      - 800
+      - 800
+    height: 534
+    fit: none
+    tags:
+      - hall
+      - sage
+  custom/hall2_woven_rug:
+    name: Pale Woven Jute Rug 250x270
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/hall2_woven_rug.glb
+    size:
+      - 2507
+      - 2707
+    height: 16
+    fit: none
+    tags:
+      - hall
+      - sage
+  custom/hall2_paradise:
+    name: Bird of Paradise in White Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/hall2_paradise.glb
+    size:
+      - 906
+      - 836
+    height: 1596
+    fit: none
+    tags:
+      - hall
+      - sage
+  custom/hall2_cushions:
+    name: Loose Cushions for the Emila Sectional
+    category: decor
+    type: cushion
+    collection: custom
+    file: models/custom/hall2_cushions.glb
+    size:
+      - 1873
+      - 369
+    height: 436
     fit: none
     use_mount: true
     tags:
       - hall
-      - art
-  custom/hall2_flute_panel:
-    name: Fluted Beige Panel 1050
-    category: decor
-    type: feature_wall
-    collection: custom
-    file: models/custom/hall2_flute_panel.glb
-    size:
-      - 1050
-      - 25
-    height: 2400
-    fit: none
-    tags:
-      - hall
       - sage
-  custom/hall2_cream_table:
-    name: Cream Stone Two-tier Coffee Table
-    category: tables
-    type: coffee_table
-    collection: custom
-    file: models/custom/hall2_cream_table.glb
-    size:
-      - 1200
-      - 680
-    height: 536
-    fit: none
-    tags:
-      - hall
-      - cream
-  custom/hall2_ribbed_rug:
-    name: Ribbed Cream Wool Rug
-    category: decor
-    type: rug
-    collection: custom
-    file: models/custom/hall2_ribbed_rug.glb
-    size:
-      - 2400
-      - 2600
-    height: 18
-    tags:
-      - hall
-      - cream
-  custom/hall2_pouf_sage:
-    name: Boucle Pouf - Sage
-    category: seating
-    type: ottoman
-    collection: custom
-    file: models/custom/hall2_pouf_sage.glb
-    size:
-      - 524
-      - 524
-    height: 402
-    fit: none
-    tags:
-      - hall
-      - sage
-  custom/hall2_pouf_cream:
-    name: Boucle Pouf - Cream
-    category: seating
-    type: ottoman
-    collection: custom
-    file: models/custom/hall2_pouf_cream.glb
-    size:
-      - 444
-      - 444
-    height: 362
-    fit: none
-    tags:
-      - hall
-      - cream
-  custom/hall2_drum_table:
-    name: Fluted Drum Side Table
-    category: tables
-    type: side_table
-    collection: custom
-    file: models/custom/hall2_drum_table.glb
-    size:
-      - 420
-      - 420
-    height: 630
-    fit: none
-    tags:
-      - hall
-      - cream
-  custom/hall2_linen_lamp:
-    name: Brass and Linen Floor Lamp
-    category: lighting
-    type: floor_lamp
-    collection: custom
-    file: models/custom/hall2_linen_lamp.glb
-    size:
-      - 419
-      - 419
-    height: 1580
-    lights:
-      bulb0:
-        intensity: 5
-        distance: 2.6
-        room: true
-        beam: down
-      bulb1:
-        intensity: 4
-        distance: 2.6
-        room: true
-        beam: up
-    tags:
-      - hall
-      - cream
   custom/boys_art_1:
     name: Botanical Print - Sun and Moon
     category: decor
@@ -2567,12 +3469,12 @@ library:
     tags:
       - bedroom
       - kids
-  custom/emila_sectional_grey:
-    name: Emila Left Aligned Sectional Recliner - Grey
+  custom/emila_sectional_cream:
+    name: Emila Left Aligned Sectional Recliner - Cream
     category: seating
     type: sofa
     collection: custom
-    file: models/custom/emila_sectional_grey.glb
+    file: models/custom/emila_sectional_cream.glb
     size:
       - 2370
       - 1640
@@ -2581,7 +3483,7 @@ library:
     tags:
       - living
       - fabric
-      - grey
+      - cream
   custom/atticus_recliner:
     name: Atticus Motorized Swivel Recliner - Shitake Beige
     category: seating
@@ -2597,3 +3499,535 @@ library:
       - living
       - fabric
       - beige
+  custom/kit_north_run:
+    name: Kitchen Worktop Run with Hob Drawers
+    category: storage
+    type: counter
+    collection: custom
+    file: models/custom/kit_north_run.glb
+    size:
+      - 4880
+      - 600
+    height: 1400
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_south_run:
+    name: Kitchen Worktop Run with Dishwasher
+    category: storage
+    type: counter
+    collection: custom
+    file: models/custom/kit_south_run.glb
+    size:
+      - 3080
+      - 600
+    height: 1400
+    fit: none
+    keep_origin: true
+    rotate_y: 180
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_sink_run:
+    name: Kitchen Sink Run
+    category: storage
+    type: counter
+    collection: custom
+    file: models/custom/kit_sink_run.glb
+    size:
+      - 600
+      - 1702
+    height: 1400
+    fit: none
+    keep_origin: true
+    rotate_y: -90
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_fridge_wall:
+    name: Fridge Surround and Larder
+    category: storage
+    type: closet
+    collection: custom
+    file: models/custom/kit_fridge_wall.glb
+    size:
+      - 1495
+      - 600
+    height: 2300
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_tall_units:
+    name: Kitchen Tall Units
+    category: storage
+    type: closet
+    collection: custom
+    file: models/custom/kit_tall_units.glb
+    size:
+      - 2902
+      - 402
+    height: 2600
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_glass_unit_l:
+    name: Reeded Glass Wall Unit 350
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/kit_glass_unit_l.glb
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffdca8'
+        distance: 0.9
+        room: true
+        beam: down
+    size:
+      - 350
+      - 350
+    height: 800
+    fit: none
+    keep_origin: true
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_glass_unit_r:
+    name: Reeded Glass Wall Unit 470
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/kit_glass_unit_r.glb
+    lights:
+      bulb0:
+        intensity: 0.9
+        color: '#ffdca8'
+        distance: 0.9
+        room: true
+        beam: down
+    size:
+      - 470
+      - 350
+    height: 800
+    fit: none
+    keep_origin: true
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_wall_unit:
+    name: Oak Wall Unit 530
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/kit_wall_unit.glb
+    size:
+      - 530
+      - 350
+    height: 800
+    fit: none
+    keep_origin: true
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_wall_unit_east:
+    name: Oak Wall Unit 660
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/kit_wall_unit_east.glb
+    size:
+      - 350
+      - 662
+    height: 800
+    fit: none
+    keep_origin: true
+    rotate_y: -90
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_hood:
+    name: Black Angled Chimney with Oak Cornice
+    category: other
+    type: chimney
+    collection: custom
+    file: models/custom/kit_hood.glb
+    size:
+      - 600
+      - 480
+    height: 719
+    fit: none
+    keep_origin: true
+    y_offset: 1513
+    lights:
+      bulb0:
+        intensity: 1.6
+        color: '#ffe8c8'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_hob:
+    name: Four Burner Glass Gas Hob
+    category: other
+    type: hob
+    collection: custom
+    file: models/custom/kit_hob.glb
+    size:
+      - 740
+      - 510
+    height: 243
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_microwave:
+    name: Convection Microwave Oven
+    category: other
+    type: microwave
+    collection: custom
+    file: models/custom/kit_microwave.glb
+    size:
+      - 540
+      - 430
+    height: 320
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_fridge:
+    name: French Door Fridge Steel
+    category: other
+    type: fridge
+    collection: custom
+    file: models/custom/kit_fridge.glb
+    size:
+      - 825
+      - 720
+    height: 1790
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_purifier:
+    name: Wall Water Purifier
+    category: other
+    type: purifier
+    collection: custom
+    file: models/custom/kit_purifier.glb
+    size:
+      - 300
+      - 240
+    height: 490
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_hob_side:
+    name: Oil and Spice Tray
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/kit_hob_side.glb
+    size:
+      - 420
+      - 200
+    height: 303
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_prep:
+    name: Chopping Boards and Spoon Crock
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/kit_prep.glb
+    size:
+      - 480
+      - 200
+    height: 409
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_pantry_corner:
+    name: Mixer Grinder and Canisters
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/kit_pantry_corner.glb
+    size:
+      - 700
+      - 240
+    height: 352
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_breakfast:
+    name: Kettle and Toaster
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/kit_breakfast.glb
+    size:
+      - 560
+      - 240
+    height: 290
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_fruit_bowl:
+    name: Fruit Bowl
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/kit_fruit_bowl.glb
+    size:
+      - 300
+      - 300
+    height: 153
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/kit_runner:
+    name: Jute Kitchen Runner
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/kit_runner.glb
+    size:
+      - 2200
+      - 650
+    height: 10
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_base:
+    name: Work Area Counter
+    category: storage
+    type: counter
+    collection: custom
+    file: models/custom/util_base.glb
+    size:
+      - 4638
+      - 600
+    height: 1213
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_wall_l:
+    name: Work Area Wall Units 1450
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/util_wall_l.glb
+    size:
+      - 1450
+      - 330
+    height: 800
+    fit: none
+    keep_origin: true
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_wall_r:
+    name: Work Area Wall Units 2418
+    category: storage
+    type: wall_cabinet
+    collection: custom
+    file: models/custom/util_wall_r.glb
+    size:
+      - 2418
+      - 330
+    height: 800
+    fit: none
+    keep_origin: true
+    y_offset: 1400
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_hood:
+    name: Steel Pyramid Chimney
+    category: other
+    type: chimney
+    collection: custom
+    file: models/custom/util_hood.glb
+    size:
+      - 700
+      - 460
+    height: 685
+    fit: none
+    keep_origin: true
+    y_offset: 1513
+    lights:
+      bulb0:
+        intensity: 1.4
+        color: '#ffe8c8'
+        distance: 1.8
+        room: true
+        beam: down
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_hob:
+    name: Two Burner Steel Gas Stove
+    category: other
+    type: hob
+    collection: custom
+    file: models/custom/util_hob.glb
+    size:
+      - 680
+      - 420
+    height: 336
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_fridge:
+    name: Blue Vine Double Door Fridge
+    category: other
+    type: fridge
+    collection: custom
+    file: models/custom/util_fridge.glb
+    size:
+      - 600
+      - 640
+    height: 1700
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_washer:
+    name: Front Loading Washing Machine
+    category: other
+    type: washing_machine
+    collection: custom
+    file: models/custom/util_washer.glb
+    size:
+      - 600
+      - 560
+    height: 1092
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_dish_rack:
+    name: Dish Rack
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/util_dish_rack.glb
+    size:
+      - 400
+      - 320
+    height: 224
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_masala:
+    name: Spice Rack
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/util_masala.glb
+    size:
+      - 460
+      - 160
+    height: 245
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_pots:
+    name: Rice Tins and Clay Water Pot
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/util_pots.glb
+    size:
+      - 620
+      - 260
+    height: 286
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_broom_rail:
+    name: Broom and Mop Rail
+    category: decor
+    type: decor
+    collection: custom
+    file: models/custom/util_broom_rail.glb
+    size:
+      - 620
+      - 110
+    height: 1441
+    fit: none
+    keep_origin: true
+    y_offset: 40
+    tags:
+      - kitchen
+    color_slots: []
+  custom/util_mat:
+    name: Kitchen Floor Mat
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/util_mat.glb
+    size:
+      - 1200
+      - 450
+    height: 10
+    fit: none
+    keep_origin: true
+    tags:
+      - kitchen
+    color_slots: []

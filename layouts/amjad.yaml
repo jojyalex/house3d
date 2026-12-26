@@ -39,8 +39,24 @@ levels:
           - 1030
         within: gf_stair_hall
         walls: false
+        wall_finish:
+          north: tile_girls_light
+          west: tile_girls_light
       - id: gf_wc
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        wall_finish:
+          north: tile_girls_light
+          south: tile_girls_light
+          east: tile_girls_light
+          west: tile_girls_light
         label: WASHROOM
         color: '#d9cdb8'
         origin:
@@ -98,7 +114,7 @@ levels:
           - 3945
           - 3700
         wall_finish:
-          north: suede
+          north: clay
       - id: gf_living
         type: living
         label: LIVING ROOM
@@ -110,7 +126,7 @@ levels:
           - 6135
           - 3700
         wall_finish:
-          north: suede
+          north: clay
       - id: gf_bedroom
         type: bedroom
         label: GF BEDROOM
@@ -123,6 +139,17 @@ levels:
           - 4155
       - id: gf_toilet_att
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
+          cove: south
         label: TOILET
         color: '#d9cdb8'
         origin:
@@ -138,7 +165,7 @@ levels:
           west: tile_girls_light
       - id: gf_lift
         type: lift
-        label: LIFT SHAFT
+        label: LIFT
         color: '#9aa3ad'
         origin:
           - 3900
@@ -294,6 +321,7 @@ levels:
         height: 2100
         curtain: '#e9e6df'
         sheer: true
+        rod: brass
         frame: '#1b1b1d'
       - id: W_liv_e
         type: window
@@ -304,6 +332,8 @@ levels:
         sill: 150
         height: 2050
         sheer: true
+        drape: '#ece1cd'
+        rod: brass
       - id: W_din
         type: window
         room: gf_dining
@@ -313,6 +343,8 @@ levels:
         sill: 150
         height: 2050
         sheer: true
+        drape: '#ece1cd'
+        rod: brass
       - id: W_bed
         type: window
         room: gf_bedroom
@@ -380,10 +412,11 @@ levels:
         type: window
         room: gf_stair_hall
         side: north
-        offset: 1185
-        width: 2100
+        offset: 185
+        width: 3172
         sill: 2150
         height: 450
+        panes: 3
         curtain: false
         architrave: teak
         blind: roman
@@ -400,6 +433,7 @@ levels:
         blind: roman
         glass: frosted
         panes: 4
+        closed_pane: end
         exhaust: start
         fan: next
       - id: D_kit_back
@@ -464,6 +498,16 @@ levels:
         width: 850
         hinge: end
         open: 90
+        style: panels
+      - id: L_gf_lift
+        type: door
+        room: gf_lift
+        side: north
+        offset: 375
+        width: 900
+        leaf: lift
+        color: '#9aa3ad'
+        frame: '#7d8287'
       - id: A_gf_tatt
         type: door
         room: gf_toilet_att
@@ -485,135 +529,116 @@ levels:
       - room: gf_living
         type: feature_wall
         at:
-          - 1440
-          - 58
+          - 1480
+          - 3316
         size:
-          - 90
-          - 40
-        facing: north
-        finish: slats
-        height: 2650
+          - 1960
+          - 318
+        facing: south
+        model: custom/formal_entrance_wall
+      - room: gf_living
+        type: feature_wall
+        at:
+          - 3440
+          - 3516
+        size:
+          - 2580
+          - 218
+        facing: south
+        model: custom/formal_slit_wall
       - room: gf_living
         type: sofa
         at:
-          - 4820
-          - 685
+          - 3470
+          - 2690
         size:
-          - 2390
-          - 980
-        facing: west
-        model: custom/concept_sofa_3
-        color: '#a8916c'
-        materials:
-          Cushion:
-            color: '#6a1d0c'
-      - room: gf_living
-        type: sofa
-        at:
-          - 2900
-          - 2680
-        size:
-          - 1810
-          - 940
+          - 2151
+          - 881
         facing: south
-        model: custom/concept_sofa_2
-        color: '#a8916c'
-        materials:
-          Cushion:
-            color: '#d9cdb4'
-      - room: gf_living
-        type: clock
-        at:
-          - 2090
-          - 3602
-        size:
-          - 1200
-          - 40
-        facing: south
-        model: custom/hall_art
-        mount: 1000
-      - room: gf_living
-        type: floor_lamp
-        at:
-          - 5240
-          - 295
-        size:
-          - 384
-          - 384
-        model: custom/hall_floor_lamp
-      - room: gf_living
-        type: plant
-        at:
-          - 5470
-          - 3360
-        size:
-          - 400
-          - 400
-        model: custom/gp_youngpalm_cream
-      - room: gf_living
-        type: plant
-        at:
-          - 3940
-          - 1935
-        size:
-          - 400
-          - 400
-        model: custom/gp_birkin_mint
-        mount: 420
+        model: custom/formal_sofa
       - room: gf_living
         type: armchair
         at:
-          - 3630
-          - 210
+          - 3698
+          - 428
         size:
-          - 1170
-          - 985
+          - 724
+          - 697
         facing: north
-        model: custom/concept_sofa_1
-        color: '#a8916c'
-        materials:
-          Cushion:
-            color: '#d9cdb4'
+        turn: 10
+        model: custom/formal_tambour_chair
       - room: gf_living
-        type: ottoman
+        type: armchair
         at:
-          - 2190
-          - 2960
+          - 4618
+          - 428
         size:
-          - 620
-          - 620
-        facing: south
-        model: custom/concept_pouf
-        color: '#6a1d0c'
+          - 724
+          - 697
+        facing: north
+        turn: -10
+        model: custom/formal_tambour_chair
       - room: gf_living
         type: coffee_table
         at:
-          - 3490
-          - 1485
+          - 4000
+          - 1400
         size:
-          - 900
-          - 900
+          - 1044
+          - 800
         facing: south
-        model: custom/concept_teapoy
+        model: custom/formal_tables
       - room: gf_living
         type: rug
         at:
-          - 2840
-          - 1110
+          - 3405
+          - 660
         size:
-          - 2800
-          - 2300
-        model: custom/hall_rug
+          - 2280
+          - 2200
+        facing: south
+        model: custom/formal_rug
+      - room: gf_living
+        type: side_table
+        at:
+          - 5835
+          - 3400
+        size:
+          - 340
+          - 340
+        facing: south
+        model: custom/formal_side_table
+      - room: gf_living
+        type: pendant
+        at:
+          - 5672
+          - 3260
+        size:
+          - 302
+          - 268
+        facing: south
+        mount: 1388
+        model: custom/formal_pendants
+      - room: gf_living
+        type: plant
+        at:
+          - 5590
+          - 470
+        size:
+          - 469
+          - 469
+        facing: south
+        model: custom/formal_olive
       - room: gf_living
         type: swing
         at:
           - 890
-          - 1880
+          - 1846
         size:
           - 1830
           - 780
         facing: east
-        model: custom/concept_swing_6ft
+        model: custom/concept_swing_6ft_high
       - room: gf_living
         type: fan
         at:
@@ -632,39 +657,17 @@ levels:
           - 900
           - 250
         facing: west
+        mount: 2352
       - room: gf_dining
         type: feature_wall
         at:
           - 115
           - 58
         size:
-          - 2590
-          - 40
+          - 5618
+          - 50
         facing: north
-        finish: slats
-        height: 2650
-      - room: gf_dining
-        type: feature_wall
-        at:
-          - 3725
-          - 58
-        size:
-          - 200
-          - 40
-        facing: north
-        finish: slats
-        height: 2650
-      - room: gf_living
-        type: feature_wall
-        at:
-          - 70
-          - 58
-        size:
-          - 1360
-          - 25
-        facing: north
-        color: '#e9e1cf'
-        height: 2400
+        model: custom/hall_fluted_wall_lift
       - room: gf_dining
         type: sideboard
         at:
@@ -676,10 +679,21 @@ levels:
         facing: north
         model: custom/hall_console
       - room: gf_dining
+        type: decor
+        at:
+          - 152
+          - 112
+        size:
+          - 2559
+          - 392
+        facing: north
+        mount: 1193
+        model: custom/dining_console_styling
+      - room: gf_dining
         type: plant
         at:
-          - 335
-          - 3330
+          - 545
+          - 3290
         size:
           - 400
           - 400
@@ -695,6 +709,17 @@ levels:
         facing: south
         model: custom/concept_dining_table
       - room: gf_dining
+        type: decor
+        at:
+          - 623
+          - 1650
+        size:
+          - 1724
+          - 860
+        facing: south
+        mount: 760
+        model: custom/dining_table_setting
+      - room: gf_dining
         type: chair
         at:
           - 525
@@ -723,7 +748,7 @@ levels:
           - 626
           - 542
         facing: south
-        model: custom/concept_dining_chair
+        model: custom/concept_dining_chair_green
       - room: gf_dining
         type: chair
         at:
@@ -733,7 +758,7 @@ levels:
           - 626
           - 542
         facing: north
-        model: custom/concept_dining_chair
+        model: custom/concept_dining_chair_green
       - room: gf_dining
         type: chair
         at:
@@ -772,45 +797,70 @@ levels:
           - 900
           - 250
         facing: east
-      - room: gf_wash
+        mount: 2352
+      - room: gf_dining
         type: partition
         at:
           - 115
-          - -40
+          - 3576
         size:
-          - 850
-          - 120
-        facing: north
-        finish: shelf
-        height: 2750
-        color: '#8a5a2b'
+          - 851
+          - 221
+        facing: south
+        model: custom/dining_ripple_partition
       - room: gf_wash
         type: basin
         at:
-          - 115
-          - 150
+          - 117
+          - 88
         size:
-          - 680
-          - 400
+          - 880
+          - 450
         facing: east
+        model: custom/wash_stone_vanity
       - room: gf_wash
-        type: mirror
+        type: rug
         at:
-          - 115
-          - 190
+          - 590
+          - 168
         size:
-          - 600
-          - 30
+          - 720
+          - 420
         facing: east
+        model: custom/wash_mat
+      - room: gf_wc
+        type: ledge
+        at:
+          - 117
+          - 1800
+        size:
+          - 932
+          - 128
+        facing: south
+        finish: tile_girls_dark
+        height: 1150
       - room: gf_wc
         type: wc
         at:
-          - 265
-          - 1320
+          - 267
+          - 1265
         size:
-          - 400
-          - 600
+          - 678
+          - 535
         facing: south
+        mount: 115
+        model: custom/bath_wash_wc
+      - room: gf_wc
+        type: basin
+        at:
+          - 117
+          - 257
+        size:
+          - 758
+          - 250
+        facing: east
+        mount: 520
+        model: custom/bath_wash_basin
       - room: gf_kitchen
         type: closet
         at:
@@ -820,29 +870,27 @@ levels:
           - 2902
           - 402
         facing: east
-        height: 2600
-        color: '#f4f1ea'
-      - room: gf_kitchen
-        type: fridge
-        at:
-          - 1910
-          - 58
-        size:
-          - 850
-          - 750
-        facing: north
-        finish: double
+        model: custom/kit_tall_units
       - room: gf_kitchen
         type: closet
         at:
-          - 2780
+          - 1905
           - 58
         size:
-          - 620
+          - 1495
           - 600
         facing: north
-        height: 2300
-        color: '#f4f1ea'
+        model: custom/kit_fridge_wall
+      - room: gf_kitchen
+        type: fridge
+        at:
+          - 1932
+          - 70
+        size:
+          - 825
+          - 720
+        facing: north
+        model: custom/kit_fridge
       - room: gf_kitchen
         type: counter
         at:
@@ -851,8 +899,7 @@ levels:
         size:
           - 3080
           - 600
-        color: '#f4f1ea'
-        finish: '#1b1b1e'
+        model: custom/kit_south_run
       - room: gf_kitchen
         type: counter
         at:
@@ -861,8 +908,7 @@ levels:
         size:
           - 600
           - 1702
-        color: '#f4f1ea'
-        finish: '#1b1b1e'
+        model: custom/kit_sink_run
       - room: gf_kitchen
         type: counter
         at:
@@ -871,33 +917,27 @@ levels:
         size:
           - 4880
           - 600
-        color: '#f4f1ea'
-        finish: '#1b1b1e'
-      - room: gf_kitchen
-        type: sink
-        at:
-          - 5880
-          - 1110
-        size:
-          - 600
-          - 900
+        model: custom/kit_north_run
       - room: gf_kitchen
         type: hob
         at:
+          - 3440
+          - 2405
+        size:
+          - 740
+          - 510
+        mount: 860
+        model: custom/kit_hob
+      - room: gf_kitchen
+        type: chimney
+        at:
           - 3510
-          - 2420
+          - 2480
         size:
           - 600
           - 480
-      - room: gf_kitchen
-        type: wall_cabinet
-        at:
-          - 3510
-          - 2660
-        size:
-          - 600
-          - 300
-        color: '#1b1b1e'
+        facing: south
+        model: custom/kit_hood
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -906,7 +946,7 @@ levels:
         size:
           - 350
           - 350
-        color: '#b98a56'
+        model: custom/kit_glass_unit_l
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -915,7 +955,7 @@ levels:
         size:
           - 470
           - 350
-        color: '#b98a56'
+        model: custom/kit_glass_unit_r
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -924,7 +964,7 @@ levels:
         size:
           - 530
           - 350
-        color: '#b98a56'
+        model: custom/kit_wall_unit
       - room: gf_kitchen
         type: wall_cabinet
         at:
@@ -933,7 +973,85 @@ levels:
         size:
           - 350
           - 662
-        color: '#b98a56'
+        model: custom/kit_wall_unit_east
+      - room: gf_kitchen
+        type: microwave
+        at:
+          - 5855
+          - 2385
+        size:
+          - 540
+          - 430
+        facing: south
+        turn: 45
+        mount: 860
+        model: custom/kit_microwave
+      - room: gf_kitchen
+        type: purifier
+        at:
+          - 6232
+          - 250
+        size:
+          - 300
+          - 240
+        facing: west
+        mount: 880
+        model: custom/kit_purifier
+      - room: gf_kitchen
+        type: decor
+        at:
+          - 1710
+          - 2712
+        size:
+          - 700
+          - 240
+        facing: south
+        mount: 860
+        model: custom/kit_pantry_corner
+      - room: gf_kitchen
+        type: decor
+        at:
+          - 3135
+          - 2752
+        size:
+          - 480
+          - 200
+        facing: south
+        mount: 860
+        model: custom/kit_prep
+      - room: gf_kitchen
+        type: decor
+        at:
+          - 4225
+          - 2752
+        size:
+          - 420
+          - 200
+        facing: south
+        mount: 860
+        model: custom/kit_hob_side
+      - room: gf_kitchen
+        type: decor
+        at:
+          - 3420
+          - 66
+        size:
+          - 560
+          - 240
+        facing: north
+        mount: 860
+        model: custom/kit_breakfast
+      - room: gf_kitchen
+        type: decor
+        at:
+          - 4850
+          - 200
+        size:
+          - 300
+          - 300
+        facing: north
+        mount: 860
+        model: custom/kit_fruit_bowl
       - room: gf_kitchen
         type: rug
         at:
@@ -942,7 +1060,7 @@ levels:
         size:
           - 2200
           - 650
-        color: '#cbbfa8'
+        model: custom/kit_runner
       - room: gf_kitchen
         type: fan
         at:
@@ -965,21 +1083,23 @@ levels:
       - room: gf_work_area
         type: fridge
         at:
-          - 60
+          - 125
           - 125
         size:
-          - 680
-          - 680
+          - 600
+          - 640
         facing: east
+        model: custom/util_fridge
       - room: gf_work_area
         type: washing_machine
         at:
           - 2190
-          - 1492
+          - 1532
         size:
           - 600
-          - 600
+          - 560
         facing: south
+        model: custom/util_washer
       - room: gf_work_area
         type: counter
         at:
@@ -988,26 +1108,27 @@ levels:
         size:
           - 4638
           - 600
-        color: '#efede7'
-        finish: '#1b1b1e'
-        seams: 520
+        model: custom/util_base
       - room: gf_work_area
         type: hob
         at:
-          - 4430
-          - 1562
+          - 4390
+          - 1662
         size:
-          - 600
-          - 460
+          - 680
+          - 420
+        mount: 860
+        model: custom/util_hob
       - room: gf_work_area
-        type: sink
+        type: chimney
         at:
-          - 5880
-          - 1532
+          - 4385
+          - 1632
         size:
-          - 600
-          - 520
-        finish: black
+          - 700
+          - 460
+        facing: south
+        model: custom/util_hood
       - room: gf_work_area
         type: wall_cabinet
         at:
@@ -1016,8 +1137,7 @@ levels:
         size:
           - 1450
           - 330
-        color: '#efede7'
-        seams: 480
+        model: custom/util_wall_l
       - room: gf_work_area
         type: wall_cabinet
         at:
@@ -1026,8 +1146,59 @@ levels:
         size:
           - 2418
           - 330
-        color: '#efede7'
-        seams: 480
+        model: custom/util_wall_r
+      - room: gf_work_area
+        type: decor
+        at:
+          - 6442
+          - 1617
+        size:
+          - 400
+          - 320
+        facing: south
+        mount: 864
+        model: custom/util_dish_rack
+      - room: gf_work_area
+        type: decor
+        at:
+          - 3880
+          - 1920
+        size:
+          - 460
+          - 160
+        facing: south
+        mount: 860
+        model: custom/util_masala
+      - room: gf_work_area
+        type: decor
+        at:
+          - 3230
+          - 1822
+        size:
+          - 620
+          - 260
+        facing: south
+        mount: 860
+        model: custom/util_pots
+      - room: gf_work_area
+        type: decor
+        at:
+          - 4700
+          - 123
+        size:
+          - 620
+          - 110
+        facing: north
+        model: custom/util_broom_rail
+      - room: gf_work_area
+        type: rug
+        at:
+          - 5580
+          - 1010
+        size:
+          - 1200
+          - 450
+        model: custom/util_mat
       - room: gf_work_area
         type: dining_table
         at:
@@ -1092,8 +1263,8 @@ levels:
       - room: gf_bedroom
         type: plant
         at:
-          - 925
-          - 475
+          - 940
+          - 535
         size:
           - 400
           - 400
@@ -1213,52 +1384,80 @@ levels:
           - 1200
         model: custom/site_fan
       - room: gf_toilet_att
+        type: mirror
+        at:
+          - 1387
+          - 1704
+        size:
+          - 672
+          - 297
+        facing: west
+        mount: 862
+        model: custom/bath_mother_mirror
+      - room: gf_toilet_att
+        type: basin
+        at:
+          - 1231
+          - 1447
+        size:
+          - 932
+          - 456
+        facing: west
+        mount: 394
+        model: custom/bath_mother_vanity
+      - room: gf_toilet_att
         type: shower
         at:
-          - 742
-          - 115
+          - 419
+          - 123
         size:
-          - 950
-          - 950
+          - 1264
+          - 942
         facing: north
-        finish: glass_panel
+        model: custom/bath_mother_shower
       - room: gf_toilet_att
         type: ledge
         at:
-          - 57
-          - 115
+          - 66
+          - 123
         size:
-          - 679
-          - 120
+          - 670
+          - 128
         facing: north
         finish: tile_girls_dark
       - room: gf_toilet_att
         type: wc
         at:
-          - 180
-          - 115
+          - 66
+          - 251
         size:
-          - 400
-          - 600
+          - 666
+          - 678
         facing: north
+        mount: 155
+        model: custom/bath_mother_wc
       - room: gf_toilet_att
-        type: basin
+        type: shelf
         at:
-          - 1242
-          - 1525
+          - 85
+          - 96
         size:
-          - 800
-          - 450
-        facing: west
+          - 620
+          - 301
+        facing: north
+        mount: 1250
+        model: custom/bath_mother_ledge
       - room: gf_toilet_att
-        type: mirror
+        type: shelf
         at:
-          - 1662
-          - 1675
+          - 66
+          - 948
         size:
-          - 500
-          - 30
-        facing: west
+          - 584
+          - 102
+        facing: east
+        mount: 560
+        model: custom/bath_mother_towels
       - room: gf_porch_back
         type: rug
         at:
@@ -1271,7 +1470,7 @@ levels:
       - room: gf_porch_back
         type: plant
         at:
-          - 310
+          - 355
           - 620
         size:
           - 400
@@ -1386,6 +1585,17 @@ levels:
           - 3075
       - id: ff_bath
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
+          cove: east
         label: MASTER BATH
         color: '#d9cdb8'
         origin:
@@ -1401,6 +1611,16 @@ levels:
           west: tile_master_light
       - id: ff_bath_entry
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
         label: BATH ENTRY
         color: '#d9cdb8'
         origin:
@@ -1455,6 +1675,17 @@ levels:
           - 4155
       - id: ff_bath_att
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
+          cove: south
         label: BATH
         color: '#d9cdb8'
         origin:
@@ -1470,7 +1701,7 @@ levels:
           west: tile_girls_light
       - id: ff_lift
         type: lift
-        label: LIFT SHAFT
+        label: LIFT
         color: '#9aa3ad'
         origin:
           - 3900
@@ -1520,10 +1751,11 @@ levels:
         type: window
         room: ff_stair_hall
         side: north
-        offset: 1185
-        width: 2100
+        offset: 185
+        width: 3172
         sill: 2150
         height: 450
+        panes: 3
         curtain: false
         architrave: teak
         blind: roman
@@ -1563,6 +1795,7 @@ levels:
         blind: roman
         glass: frosted
         panes: 4
+        closed_pane: start
         exhaust: end
       - id: A_ff_bed
         type: door
@@ -1572,6 +1805,16 @@ levels:
         width: 850
         hinge: end
         open: 90
+        style: six_panels
+      - id: L_ff_lift
+        type: door
+        room: ff_lift
+        side: north
+        offset: 375
+        width: 900
+        leaf: lift
+        color: '#9aa3ad'
+        frame: '#7d8287'
       - id: W_ff_hall
         type: window
         room: ff_family
@@ -1645,6 +1888,8 @@ levels:
         sill: 1030
         height: 1590
         sheer: true
+        drape: '#c3c7ae'
+        rod: brass
         curtain_drop: sill
       - id: V_batt
         type: window
@@ -1659,10 +1904,12 @@ levels:
         blind: roman
         glass: frosted
         panes: 4
+        closed_pane: end
         exhaust: start
         fan: next
       - id: A_ff_th
         type: door
+        style: six_panels
         room: ff_art
         side: south
         offset: 930
@@ -1675,6 +1922,7 @@ levels:
         width: 820
         hinge: end
         open: 90
+        style: six_panels
       - id: A_ff_batt
         type: door
         room: ff_bath_att
@@ -1685,17 +1933,6 @@ levels:
         open: 90
     canopies: []
     furniture:
-      - room: ff_family
-        type: feature_wall
-        at:
-          - 3985
-          - 58
-        size:
-          - 1150
-          - 25
-        facing: north
-        color: '#ece6d8'
-        height: 2400
       - room: ff_family
         type: sideboard
         at:
@@ -1802,7 +2039,7 @@ levels:
       - room: ff_family
         type: clock
         at:
-          - 1242
+          - 1197
           - 58
         size:
           - 1196
@@ -1813,8 +2050,8 @@ levels:
       - room: ff_family
         type: side_table
         at:
-          - 2465
-          - 290
+          - 2525
+          - 275
         size:
           - 364
           - 351
@@ -1871,65 +2108,120 @@ levels:
         height: 2150
         finish: oak_band
       - room: ff_art
+        type: feature_wall
+        at:
+          - 3585
+          - 62
+        size:
+          - 2950
+          - 7
+        facing: west
+        model: custom/atelier_mural
+        height: 2700
+      - room: ff_art
         type: desk
         at:
-          - 2992
-          - 930
+          - 2934
+          - 875
         size:
-          - 1500
-          - 600
+          - 1250
+          - 650
         facing: west
+        model: custom/atelier_table
       - room: ff_art
         type: chair
         at:
-          - 2450
-          - 1440
+          - 2300
+          - 1169
         size:
-          - 480
-          - 500
+          - 632
+          - 574
         facing: east
-        color: '#b98a56'
-      - room: ff_art
-        type: partition
-        at:
-          - 1120
-          - 2640
-        size:
-          - 700
-          - 60
-        facing: south
-        height: 1700
-        color: '#b07a45'
-      - room: ff_art
-        type: feature_wall
-        at:
-          - 1170
-          - 2570
-        size:
-          - 600
-          - 30
-        facing: south
-        height: 1550
-        color: '#d9a27c'
+        turn: 14
+        model: custom/atelier_chair
       - room: ff_art
         type: shelf
         at:
-          - 1950
-          - 58
+          - 3434
+          - 875
         size:
-          - 1200
-          - 300
+          - 1250
+          - 150
+        facing: west
+        mount: 1000
+        model: custom/atelier_colour_shelf
+      - room: ff_art
+        type: partition
+        at:
+          - 2908
+          - 173
+        size:
+          - 544
+          - 570
         facing: north
-        model: classy/hazel-shelf-2080
+        turn: -45
+        model: custom/atelier_easel
+      - room: ff_art
+        type: storage
+        at:
+          - 1960
+          - 62
+        size:
+          - 820
+          - 448
+        facing: north
+        model: custom/atelier_paper_chest
+      - room: ff_art
+        type: clock
+        at:
+          - 1990
+          - 60
+        size:
+          - 760
+          - 189
+        facing: north
+        mount: 1040
+        model: custom/atelier_artwork_frame
+      - room: ff_art
+        type: storage
+        at:
+          - 3170
+          - 2140
+        size:
+          - 408
+          - 394
+        facing: west
+        model: custom/atelier_trolley
+      - room: ff_art
+        type: shelf
+        at:
+          - 1300
+          - 2655
+        size:
+          - 550
+          - 298
+        facing: south
+        model: custom/atelier_book_nook
       - room: ff_art
         type: plant
         at:
-          - 3300
-          - 2685
+          - 3260
+          - 2710
         size:
           - 400
           - 400
-        model: custom/gp_alocasia_damask
+        turn: 180
+        model: custom/gp_snake_marble
+      - room: ff_art
+        type: bench
+        at:
+          - 2066
+          - 2070
+        size:
+          - 840
+          - 340
+        facing: north
+        model: custom/atelier_bench
       - room: ff_art
         type: fan
         at:
@@ -1943,22 +2235,12 @@ levels:
         type: piano
         at:
           - 1880
-          - 2490
+          - 2435
         size:
           - 1212
           - 520
         facing: south
         model: custom/hall1_organ
-      - room: ff_art
-        type: bench
-        at:
-          - 2061
-          - 2110
-        size:
-          - 850
-          - 350
-        facing: north
-        model: classy/oslo-bench-2093
       - room: ff_bedroom_2
         type: feature_wall
         at:
@@ -1988,7 +2270,7 @@ levels:
         type: night_table
         at:
           - 79
-          - 230
+          - 235
         size:
           - 350
           - 400
@@ -2093,57 +2375,124 @@ levels:
           - 1200
         model: custom/site_fan
       - room: ff_bath
-        type: basin
-        at:
-          - 70
-          - 1830
-        size:
-          - 800
-          - 450
-        facing: south
-      - room: ff_bath
         type: mirror
         at:
-          - 195
-          - 2250
+          - 65
+          - 2081
         size:
-          - 550
-          - 30
+          - 838
+          - 191
         facing: south
+        mount: 862
+        model: custom/bath_master_mirror
+      - room: ff_bath
+        type: basin
+        at:
+          - 59
+          - 1799
+        size:
+          - 1112
+          - 476
+        facing: south
+        mount: 394
+        model: custom/bath_master_vanity
       - room: ff_bath
         type: shower
         at:
-          - 1830
-          - 1330
+          - 1820
+          - 1008
         size:
-          - 950
-          - 1000
+          - 1264
+          - 1002
         facing: west
-        finish: glass_panel
+        model: custom/bath_master_shower
       - room: ff_bath
         type: ledge
         at:
-          - 2710
-          - 57
+          - 2694
+          - 65
         size:
-          - 1267
-          - 120
+          - 1259
+          - 128
         facing: west
         finish: tile_master_dark
       - room: ff_bath
         type: wc
         at:
-          - 2230
-          - 600
+          - 2159
+          - 378
         size:
-          - 400
-          - 600
+          - 678
+          - 535
         facing: west
+        mount: 115
+        model: custom/bath_master_wc
+      - room: ff_bath
+        type: shelf
+        at:
+          - 2477
+          - 140
+        size:
+          - 1205
+          - 372
+        facing: west
+        mount: 1250
+        model: custom/bath_master_ledge
+      - room: ff_bath
+        type: shelf
+        at:
+          - 1378
+          - 65
+        size:
+          - 744
+          - 102
+        facing: north
+        mount: 560
+        model: custom/bath_master_towels
+      - room: ff_bath
+        type: stool
+        at:
+          - 1480
+          - 248
+        size:
+          - 440
+          - 284
+        facing: north
+        model: custom/bath_master_stool
+      - room: ff_bath
+        type: basket
+        at:
+          - 1248
+          - 1842
+        size:
+          - 483
+          - 415
+        facing: south
+        model: custom/bath_basket
+      - room: ff_bath
+        type: rug
+        at:
+          - 930
+          - 1250
+        size:
+          - 800
+          - 500
+        facing: south
+        model: custom/bath_mat_sand
+      - room: ff_bath
+        type: plant
+        at:
+          - 1195
+          - 240
+        size:
+          - 330
+          - 330
+        model: custom/gp_snake_marble
       - room: ff_bedroom_3
         type: bunk_bed
         at:
           - 311
-          - 245
+          - 300
         size:
           - 1981
           - 1649
@@ -2231,7 +2580,7 @@ levels:
         type: armchair
         at:
           - 128
-          - 2262
+          - 2300
         size:
           - 762
           - 778
@@ -2241,7 +2590,7 @@ levels:
         type: side_table
         at:
           - 1130
-          - 2500
+          - 2530
         size:
           - 395
           - 422
@@ -2309,52 +2658,100 @@ levels:
           - 1200
         model: custom/site_fan
       - room: ff_bath_att
+        type: mirror
+        at:
+          - 1507
+          - 1732
+        size:
+          - 645
+          - 177
+        facing: west
+        mount: 862
+        model: custom/bath_twins_mirror
+      - room: ff_bath_att
+        type: basin
+        at:
+          - 1231
+          - 1447
+        size:
+          - 932
+          - 456
+        facing: west
+        mount: 394
+        model: custom/bath_twins_vanity
+      - room: ff_bath_att
         type: shower
         at:
-          - 742
-          - 115
+          - 419
+          - 123
         size:
-          - 950
-          - 950
+          - 1264
+          - 942
         facing: north
-        finish: glass_panel
+        model: custom/bath_twins_shower
       - room: ff_bath_att
         type: ledge
         at:
-          - 57
-          - 115
+          - 66
+          - 123
         size:
-          - 679
-          - 120
+          - 670
+          - 128
         facing: north
         finish: tile_girls_dark
       - room: ff_bath_att
         type: wc
         at:
-          - 180
-          - 115
+          - 90
+          - 251
         size:
-          - 400
-          - 600
+          - 578
+          - 535
         facing: north
+        mount: 115
+        model: custom/bath_twins_wc
       - room: ff_bath_att
-        type: basin
+        type: shelf
         at:
-          - 1242
-          - 1525
+          - 85
+          - 96
         size:
-          - 800
+          - 620
+          - 327
+        facing: north
+        mount: 1250
+        model: custom/bath_twins_ledge
+      - room: ff_bath_att
+        type: shelf
+        at:
+          - 66
+          - 948
+        size:
+          - 584
+          - 102
+        facing: east
+        mount: 560
+        model: custom/bath_twins_towels
+      - room: ff_bath_att
+        type: stool
+        at:
+          - 1155
+          - 1685
+        size:
+          - 410
+          - 340
+        facing: west
+        model: custom/bath_twins_step
+      - room: ff_bath_att
+        type: rug
+        at:
+          - 700
+          - 1540
+        size:
+          - 700
           - 450
         facing: west
-      - room: ff_bath_att
-        type: mirror
-        at:
-          - 1662
-          - 1675
-        size:
-          - 500
-          - 30
-        facing: west
+        model: custom/bath_mat_blush
       - room: ff_balcony
         type: coffee_table
         at:
@@ -2397,8 +2794,8 @@ levels:
       - room: ff_balcony
         type: plant
         at:
-          - 470
-          - 520
+          - 485
+          - 460
         size:
           - 400
           - 400
@@ -2687,6 +3084,17 @@ levels:
           - 3075
       - id: sf_bath
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
+          cove: east
         label: BATH
         color: '#d9cdb8'
         origin:
@@ -2702,6 +3110,16 @@ levels:
           west: tile_boys_light
       - id: sf_bath_entry
         type: bath
+        floor_inlay:
+          field: tile_floor_taupe
+          border: tile_floor_taupe
+          margin:
+            - 0
+            - 0
+            - 0
+            - 0
+        grid_ceiling:
+          height: 2600
         label: BATH ENTRY
         color: '#d9cdb8'
         origin:
@@ -2746,7 +3164,7 @@ levels:
           - 3700
       - id: sf_lift
         type: lift
-        label: LIFT SHAFT
+        label: LIFT
         color: '#9aa3ad'
         origin:
           - 3900
@@ -2804,10 +3222,11 @@ levels:
         type: window
         room: sf_stair_hall
         side: north
-        offset: 1185
-        width: 2100
+        offset: 185
+        width: 3172
         sill: 2150
         height: 450
+        panes: 3
         curtain: false
         architrave: teak
         blind: roman
@@ -2847,6 +3266,7 @@ levels:
         blind: roman
         glass: frosted
         panes: 4
+        closed_pane: start
         exhaust: end
       - id: A_sf_bed
         type: door
@@ -2856,6 +3276,16 @@ levels:
         width: 850
         hinge: end
         open: 90
+        style: six_panels
+      - id: L_sf_lift
+        type: door
+        room: sf_lift
+        side: north
+        offset: 375
+        width: 900
+        leaf: lift
+        color: '#9aa3ad'
+        frame: '#7d8287'
       - id: W_sf_hall
         type: window
         room: sf_family_living
@@ -2865,7 +3295,7 @@ levels:
         sill: 800
         height: 1300
         sheer: true
-        drape: '#b3a48f'
+        drape: '#ece1cd'
         rod: brass
         curtain_drop: sill
       - id: D_sf_fam
@@ -2876,8 +3306,10 @@ levels:
         width: 1800
         leaf: slide
         sheer: true
-        drape: '#b3a48f'
-        rod: brass
+        drape: '#ece1cd'
+        drape_wide:
+          - 420
+          - 330
       - id: D_sf_bed
         type: door
         room: sf_bedroom
@@ -2910,6 +3342,7 @@ levels:
         blind: roman
       - id: A_sf_util
         type: door
+        style: six_panels
         room: sf_theatre
         side: south
         offset: 360
@@ -2920,131 +3353,106 @@ levels:
       - room: sf_family_living
         type: sofa
         at:
-          - 240
+          - 310
           - 235
         size:
           - 2370
           - 1640
         facing: east
-        model: custom/emila_sectional_grey
+        model: custom/emila_sectional_cream
       - room: sf_family_living
         type: tv_unit
         at:
-          - 5057
+          - 5079
           - 60
         size:
           - 2600
-          - 420
+          - 398
         facing: west
-        model: custom/hall2_sage_tv_wall
+        model: custom/hall2_limewash_wall
       - room: sf_family_living
         type: tv
         at:
-          - 5390
-          - 430
+          - 5400
+          - 300
         size:
           - 1660
           - 40
         facing: west
-        mount: 800
+        mount: 880
       - room: sf_family_living
         type: clock
         at:
-          - 5409
-          - 2216
+          - 3965
+          - 58
         size:
-          - 400
-          - 28
-        facing: west
-        mount: 950
-        model: custom/hall2_gold_art
+          - 1190
+          - 34
+        facing: north
+        model: custom/hall1_lift_trim
+        mount: 5
       - room: sf_family_living
         type: coffee_table
         at:
-          - 2280
-          - 860
+          - 1750
+          - 1280
         size:
-          - 1200
-          - 680
+          - 800
+          - 800
         facing: east
-        model: custom/hall2_cream_table
+        model: custom/hall2_round_oak
       - room: sf_family_living
         type: rug
         at:
-          - 1500
-          - 200
+          - 1346
+          - 346
         size:
-          - 2400
-          - 2600
-        model: custom/hall2_ribbed_rug
+          - 2507
+          - 2707
+        facing: south
+        model: custom/hall2_woven_rug
       - room: sf_family_living
-        type: ottoman
+        type: bean_bag
         at:
-          - 3300
-          - 1500
+          - 3201
+          - 1184
         size:
-          - 524
-          - 524
+          - 953
+          - 874
         facing: west
-        model: custom/hall2_pouf_sage
+        model: custom/hall2_slouch_sand
       - room: sf_family_living
-        type: ottoman
+        type: bean_bag
         at:
-          - 3420
-          - 980
+          - 3289
+          - 2338
         size:
-          - 444
-          - 444
+          - 954
+          - 886
         facing: west
-        model: custom/hall2_pouf_cream
+        model: custom/hall2_slouch_ivory
       - room: sf_family_living
-        type: side_table
+        type: cushion
         at:
-          - 540
-          - 2660
+          - 671
+          - 484
         size:
-          - 420
-          - 420
-        model: custom/hall2_drum_table
-      - room: sf_family_living
-        type: floor_lamp
-        at:
-          - 90
-          - 2680
-        size:
-          - 419
-          - 419
-        model: custom/hall2_linen_lamp
+          - 1873
+          - 369
+        facing: east
+        mount: 497
+        model: custom/hall2_cushions
       - room: sf_family_living
         type: plant
         at:
-          - 4912
-          - 66
+          - 570
+          - 2810
         size:
-          - 456
-          - 439
-        model: custom/gp_fig_cream
-      - room: sf_family_living
-        type: plant
-        at:
-          - 3930
-          - 170
-        size:
-          - 500
-          - 500
-        turn: 180
-        model: custom/gp_youngpalm_cream
-      - room: sf_family_living
-        type: feature_wall
-        at:
-          - 3985
-          - 58
-        size:
-          - 1050
-          - 25
-        facing: north
-        model: custom/hall2_flute_panel
-        height: 2400
+          - 906
+          - 836
+        facing: south
+        turn: 30
+        model: custom/hall2_paradise
       - room: sf_family_living
         type: fan
         at:
@@ -3331,7 +3739,7 @@ levels:
         type: chair
         at:
           - 1488
-          - 1440
+          - 1395
         size:
           - 674
           - 546
@@ -3595,8 +4003,8 @@ levels:
       - room: sf_bedroom
         type: plant
         at:
-          - 3700
-          - 170
+          - 3625
+          - 275
         size:
           - 400
           - 400
@@ -3611,60 +4019,128 @@ levels:
           - 1200
         model: custom/site_fan
       - room: sf_bath
-        type: basin
-        at:
-          - 70
-          - 1830
-        size:
-          - 800
-          - 450
-        facing: south
-      - room: sf_bath
         type: mirror
         at:
-          - 195
-          - 2250
+          - 65
+          - 2110
         size:
-          - 550
-          - 30
+          - 817
+          - 162
         facing: south
+        mount: 862
+        model: custom/bath_boys_mirror
+      - room: sf_bath
+        type: basin
+        at:
+          - 59
+          - 1799
+        size:
+          - 1160
+          - 476
+        facing: south
+        mount: 394
+        model: custom/bath_boys_vanity
       - room: sf_bath
         type: shower
         at:
-          - 1830
-          - 1330
+          - 1820
+          - 1008
         size:
-          - 950
-          - 1000
+          - 1264
+          - 1002
         facing: west
-        finish: glass_panel
+        model: custom/bath_boys_shower
       - room: sf_bath
         type: ledge
         at:
-          - 2710
-          - 57
+          - 2694
+          - 65
         size:
-          - 1267
-          - 120
+          - 1259
+          - 128
         facing: west
         finish: tile_boys_dark
       - room: sf_bath
         type: wc
         at:
-          - 2230
-          - 600
+          - 2159
+          - 378
         size:
-          - 400
-          - 600
+          - 678
+          - 535
         facing: west
+        mount: 115
+        model: custom/bath_boys_wc
+      - room: sf_bath
+        type: shelf
+        at:
+          - 2467
+          - 140
+        size:
+          - 1178
+          - 382
+        facing: west
+        mount: 1250
+        model: custom/bath_boys_ledge
+      - room: sf_bath
+        type: shelf
+        at:
+          - 1378
+          - 65
+        size:
+          - 744
+          - 102
+        facing: north
+        mount: 560
+        model: custom/bath_boys_towels
+      - room: sf_bath
+        type: stool
+        at:
+          - 1480
+          - 248
+        size:
+          - 440
+          - 284
+        facing: north
+        model: custom/bath_boys_stool
+      - room: sf_bath
+        type: basket
+        at:
+          - 1248
+          - 1842
+        size:
+          - 483
+          - 415
+        facing: south
+        model: custom/bath_basket
+      - room: sf_bath
+        type: rug
+        at:
+          - 930
+          - 1250
+        size:
+          - 800
+          - 500
+        facing: south
+        model: custom/bath_mat_sand
+      - room: sf_bath
+        type: plant
+        at:
+          - 1195
+          - 240
+        size:
+          - 330
+          - 330
+        model: custom/gp_snake_marble
       - room: sf_balcony
         type: plant
         at:
-          - 400
-          - 480
+          - 325
+          - 375
         size:
           - 400
           - 400
+        turn: 90
         model: custom/gp_boug_yellow
       - room: sf_balcony
         type: plant
@@ -3698,10 +4174,11 @@ levels:
         type: planter
         at:
           - 135
-          - 140
+          - 440
         size:
           - 3500
           - 450
+        turn: 180
         model: custom/gp_terrace_planter
       - room: sf_terrace_west
         type: plant
@@ -3733,8 +4210,8 @@ levels:
       - room: sf_terrace_west
         type: plant
         at:
-          - 3400
-          - 2615
+          - 3340
+          - 2645
         size:
           - 400
           - 400

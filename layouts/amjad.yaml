@@ -12,6 +12,7 @@ defaults:
     internal: 115
   floor_to_floor: 3000
   slab_thickness: 150
+  front_planter_fill: false
   wall_paint: '#ebdec8'
 levels:
   - id: GF
@@ -320,6 +321,7 @@ levels:
         width: 2400
         sill: 150
         height: 2000
+        frame: '#24120d'
         sheer: true
       - id: W_bed_w
         type: window
@@ -545,9 +547,19 @@ levels:
           - 5470
           - 3360
         size:
-          - 480
-          - 480
-        height: 1600
+          - 400
+          - 400
+        model: custom/gp_youngpalm_cream
+      - room: gf_living
+        type: plant
+        at:
+          - 3940
+          - 1935
+        size:
+          - 400
+          - 400
+        model: custom/gp_birkin_mint
+        mount: 420
       - room: gf_living
         type: armchair
         at:
@@ -671,7 +683,7 @@ levels:
         size:
           - 400
           - 400
-        height: 1600
+        model: custom/gp_areca_damask
       - room: gf_dining
         type: dining_table
         at:
@@ -940,6 +952,16 @@ levels:
           - 1200
           - 1200
         model: custom/site_fan
+      - room: gf_kitchen
+        type: plant
+        at:
+          - 5270
+          - 2700
+        size:
+          - 750
+          - 250
+        model: custom/gp_herbs
+        mount: 900
       - room: gf_work_area
         type: fridge
         at:
@@ -1075,11 +1097,7 @@ levels:
         size:
           - 400
           - 400
-        height: 950
-        model: custom/plant_areca_small
-        materials:
-          Pot:
-            color: '#8a4a2e'
+        model: custom/gp_areca_grey
       - room: gf_bedroom
         type: night_table
         at:
@@ -1253,48 +1271,48 @@ levels:
       - room: gf_porch_back
         type: plant
         at:
-          - 295
-          - 530
-        size:
-          - 340
-          - 340
-        model: custom/plant_areca
-      - room: gf_porch_back
-        type: plant
-        at:
-          - 285
-          - 180
-        size:
-          - 300
-          - 300
-        model: custom/plant_zz
-      - room: gf_porch_back
-        type: plant
-        at:
+          - 310
           - 620
-          - 160
         size:
-          - 240
-          - 240
-        model: custom/plant_pothos
+          - 400
+          - 400
+        model: custom/gp_areca_small_fluted
+      - room: gf_porch_back
+        type: plant
+        at:
+          - 310
+          - 210
+        size:
+          - 400
+          - 400
+        model: custom/gp_aglao_stone
       - room: gf_verandah
         type: plant
         at:
-          - 185
-          - 1000
+          - 130
+          - 960
         size:
-          - 340
-          - 340
-        model: custom/plant_fiddle_leaf
+          - 400
+          - 400
+        model: custom/gp_fig_fluted
       - room: gf_verandah
         type: plant
         at:
-          - 220
-          - 610
+          - 2230
+          - 960
         size:
-          - 280
-          - 280
-        model: custom/plant_peace_lily
+          - 400
+          - 400
+        model: custom/gp_snake_stone
+      - room: gf_verandah
+        type: plant
+        at:
+          - 2210
+          - 420
+        size:
+          - 400
+          - 400
+        model: custom/gp_split_stone
       - room: gf_verandah
         type: storage
         at:
@@ -1305,51 +1323,6 @@ levels:
           - 424
         facing: south
         model: custom/concept_shoe_bench
-      - room: gf_verandah
-        type: plant
-        at:
-          - 2200
-          - 1010
-        size:
-          - 340
-          - 340
-        model: custom/plant_snake
-      - room: gf_verandah
-        type: plant
-        at:
-          - 2310
-          - 610
-        size:
-          - 360
-          - 360
-        model: custom/plant_monstera
-      - room: gf_verandah
-        type: plant
-        at:
-          - 2310
-          - 200
-        size:
-          - 340
-          - 340
-        model: custom/plant_fern_stand
-      - room: gf_verandah
-        type: plant
-        at:
-          - 2030
-          - 570
-        size:
-          - 200
-          - 200
-        model: custom/plant_small_green
-      - room: gf_verandah
-        type: plant
-        at:
-          - 2000
-          - 240
-        size:
-          - 200
-          - 200
-        model: custom/plant_string_pot
       - room: gf_verandah
         type: plant
         at:
@@ -1511,11 +1484,13 @@ levels:
         color: '#8b8a86'
         origin:
           - 5650
-          - 115
+          - -1250
         size:
           - 4545
-          - 4155
-        railing: slats
+          - 5520
+        railing: none
+        wall_finish:
+          north: laterite
     stairs:
       - id: st2
         type: ushape
@@ -1708,62 +1683,8 @@ levels:
         width: 700
         hinge: end
         open: 90
-    canopies:
-      - id: canopy_lower
-        origin:
-          - 5200
-          - -3200
-        size:
-          - 6700
-          - 3200
-        z: -120
-        thickness: 60
-    pergolas:
-      - id: pergola_balcony
-        origin:
-          - 5450
-          - -900
-        size:
-          - 5000
-          - 5170
-        z: 2750
-        beam: 150
-        spacing: 1050
-        glass: true
+    canopies: []
     furniture:
-      - room: ff_family
-        type: feature_wall
-        at:
-          - 5437
-          - 60
-        size:
-          - 1870
-          - 40
-        facing: west
-        finish: wallpaper
-        height: 2650
-      - room: ff_family
-        type: feature_wall
-        at:
-          - 5437
-          - 1940
-        size:
-          - 370
-          - 40
-        facing: west
-        finish: slats
-        height: 2650
-      - room: ff_family
-        type: feature_wall
-        at:
-          - 5437
-          - 2320
-        size:
-          - 310
-          - 40
-        facing: west
-        finish: wallpaper
-        height: 2650
       - room: ff_family
         type: feature_wall
         at:
@@ -1776,15 +1697,35 @@ levels:
         color: '#ece6d8'
         height: 2400
       - room: ff_family
-        type: shelf
+        type: sideboard
         at:
-          - 4978
-          - 60
+          - 4948
+          - 1236
         size:
-          - 2600
-          - 459
+          - 1328
+          - 529
         facing: west
-        model: custom/hall1_library
+        model: custom/hall1_prayer_wall
+      - room: ff_family
+        type: plant
+        at:
+          - 5060
+          - 2530
+        size:
+          - 270
+          - 270
+        model: custom/hall1_snake_basket
+      - room: ff_family
+        type: clock
+        at:
+          - 3965
+          - 58
+        size:
+          - 1190
+          - 34
+        facing: north
+        model: custom/hall1_lift_trim
+        mount: 5
       - room: ff_family
         type: desk
         at:
@@ -1805,7 +1746,7 @@ levels:
           - 556
         facing: west
         model: custom/boys_chair
-        color: '#56634f'
+        color: '#a98660'
       - room: ff_family
         type: chair
         at:
@@ -1816,95 +1757,99 @@ levels:
           - 556
         facing: west
         model: custom/boys_chair
-        color: '#56634f'
-      - room: ff_family
-        type: piano
-        at:
-          - 1330
-          - 58
-        size:
-          - 1450
-          - 600
-        facing: north
-      - room: ff_family
-        type: bench
-        at:
-          - 1630
-          - 730
-        size:
-          - 850
-          - 350
-        facing: south
-        model: classy/oslo-bench-2093
-      - room: ff_family
-        type: clock
-        at:
-          - 1560
-          - 58
-        size:
-          - 990
-          - 22
-        facing: north
-        model: custom/hall1_prints
-        mount: 1450
+        color: '#a98660'
       - room: ff_family
         type: rug
         at:
-          - 3350
-          - 440
+          - 3009
+          - 1526
         size:
-          - 1750
-          - 1750
-        model: custom/study_jute_rug
+          - 1646
+          - 1144
+        turn: 90
+        model: custom/hall1_shag_rug
       - room: ff_family
         type: armchair
         at:
-          - 3865
-          - 130
+          - 3361
+          - 1344
         size:
-          - 722
-          - 753
+          - 872
+          - 878
+        facing: east
+        turn: -12
+        model: custom/hall1_wing_chair
+      - room: ff_family
+        type: ottoman
+        at:
+          - 3830
+          - 2290
+        size:
+          - 469
+          - 469
+        facing: east
+        model: custom/hall1_jute_pouf
+      - room: ff_family
+        type: lounger
+        at:
+          - 1253
+          - 62
+        size:
+          - 1137
+          - 1243
         facing: north
-        turn: 15
-        model: custom/hall1_reading_chair
+        model: custom/hall1_floor_cushion
+      - room: ff_family
+        type: clock
+        at:
+          - 1242
+          - 58
+        size:
+          - 1196
+          - 352
+        facing: north
+        model: custom/hall1_nook_shelves
+        mount: 1130
       - room: ff_family
         type: side_table
         at:
-          - 4010
-          - 1080
+          - 2465
+          - 290
         size:
-          - 480
-          - 480
-        model: custom/hall1_side_table
-      - room: ff_family
-        type: armchair
-        at:
-          - 3890
-          - 1760
-        size:
-          - 722
-          - 753
-        facing: south
-        turn: -15
-        model: custom/hall1_reading_chair
+          - 364
+          - 351
+        facing: north
+        model: custom/hall1_nook_table
       - room: ff_family
         type: floor_lamp
         at:
-          - 4592
-          - 75
+          - 2292
+          - 62
         size:
-          - 384
-          - 384
-        model: custom/hall_floor_lamp
+          - 547
+          - 315
+        turn: 180
+        model: custom/hall1_nook_lamp
+      - room: ff_family
+        type: clock
+        at:
+          - 3550
+          - 3589
+        size:
+          - 730
+          - 53
+        facing: south
+        model: custom/hall1_miro_mirror
+        mount: 260
       - room: ff_family
         type: plant
         at:
-          - 180
-          - 2720
+          - 325
+          - 2790
         size:
-          - 340
-          - 340
-        model: custom/plant_areca
+          - 400
+          - 400
+        model: custom/gp_zz_speckle
       - room: ff_family
         type: fan
         at:
@@ -1947,8 +1892,8 @@ levels:
       - room: ff_art
         type: partition
         at:
-          - 1500
-          - 2030
+          - 1120
+          - 2640
         size:
           - 700
           - 60
@@ -1958,8 +1903,8 @@ levels:
       - room: ff_art
         type: feature_wall
         at:
-          - 1550
-          - 1960
+          - 1170
+          - 2570
         size:
           - 600
           - 30
@@ -1982,9 +1927,9 @@ levels:
           - 3300
           - 2685
         size:
-          - 450
-          - 450
-        height: 1500
+          - 400
+          - 400
+        model: custom/gp_alocasia_damask
       - room: ff_art
         type: fan
         at:
@@ -1994,6 +1939,26 @@ levels:
           - 1200
           - 1200
         model: custom/site_fan
+      - room: ff_art
+        type: piano
+        at:
+          - 1880
+          - 2490
+        size:
+          - 1212
+          - 520
+        facing: south
+        model: custom/hall1_organ
+      - room: ff_art
+        type: bench
+        at:
+          - 2061
+          - 2110
+        size:
+          - 850
+          - 350
+        facing: north
+        model: classy/oslo-bench-2093
       - room: ff_bedroom_2
         type: feature_wall
         at:
@@ -2394,7 +2359,7 @@ levels:
         type: coffee_table
         at:
           - 1934
-          - 1515
+          - 2880
         size:
           - 621
           - 621
@@ -2404,7 +2369,7 @@ levels:
         type: armchair
         at:
           - 1069
-          - 2214
+          - 3579
         size:
           - 950
           - 921
@@ -2414,7 +2379,7 @@ levels:
         type: armchair
         at:
           - 2469
-          - 2214
+          - 3579
         size:
           - 950
           - 921
@@ -2424,7 +2389,7 @@ levels:
         type: rug
         at:
           - 970
-          - 1365
+          - 2730
         size:
           - 2550
           - 1840
@@ -2432,57 +2397,78 @@ levels:
       - room: ff_balcony
         type: plant
         at:
-          - 450
-          - 365
+          - 470
+          - 520
         size:
-          - 450
-          - 450
-        height: 1500
+          - 400
+          - 400
+        model: custom/gp_bigpalm_fluted
       - room: ff_balcony
         type: plant
         at:
-          - 1200
-          - 365
+          - 1445
+          - 430
         size:
-          - 450
-          - 450
-        height: 1000
+          - 400
+          - 400
+        model: custom/gp_adenium_pink_stone
       - room: ff_balcony
         type: plant
         at:
-          - 2050
-          - 365
+          - 2245
+          - 430
         size:
-          - 450
-          - 450
-        height: 1200
+          - 400
+          - 400
+        model: custom/gp_adenium_big_stone
       - room: ff_balcony
         type: plant
         at:
-          - 3450
-          - 365
+          - 3045
+          - 430
         size:
-          - 450
-          - 450
-        height: 1000
+          - 400
+          - 400
+        model: custom/gp_adenium_pink2_stone
       - room: ff_balcony
         type: plant
         at:
-          - 4150
-          - 365
+          - 4020
+          - 520
         size:
-          - 450
-          - 450
-        height: 1500
+          - 400
+          - 400
+        model: custom/gp_areca_fluted
       - room: ff_balcony
         type: plant
         at:
-          - 4230
-          - 2735
+          - 450
+          - 2865
         size:
-          - 500
-          - 500
-        height: 1600
+          - 400
+          - 400
+        model: custom/gp_zz_stone
+      - room: ff_balcony
+        type: plant
+        at:
+          - 4040
+          - 2865
+        size:
+          - 400
+          - 400
+        model: custom/gp_zz_stone
+        turn: 180
+      - room: ff_balcony
+        type: plant
+        at:
+          - 62
+          - 2865
+        size:
+          - 1500
+          - 150
+        model: custom/gp_wall_garden
+        turn: -90
+        mount: 850
   - id: SF
     name: Second floor
     elevation: 6000
@@ -2505,6 +2491,190 @@ levels:
         size:
           - 3650
           - 3075
+        wall_finish:
+          south: paint:#24464a
+          north: paint:#24464a
+          west: paint:#24464a
+          east: paint:#24464a
+        open_ceiling:
+          color: '#1b2e32'
+          lights:
+            - from:
+                - 1125
+                - 420
+                - 2660
+              to:
+                - 1125
+                - 2600
+                - 2660
+              aim: down
+              color: '#ffe2bd'
+              intensity: 1.7
+              reach: 4.8
+            - from:
+                - 2525
+                - 420
+                - 2660
+              to:
+                - 2525
+                - 2600
+                - 2660
+              aim: down
+              color: '#ffe2bd'
+              intensity: 1.7
+              reach: 4.8
+            - from:
+                - 725
+                - 620
+                - 2690
+              to:
+                - 725
+                - 2400
+                - 2690
+              aim: up
+              color: '#ff9a4d'
+              intensity: 0.45
+              reach: 2.2
+            - from:
+                - 1825
+                - 620
+                - 2690
+              to:
+                - 1825
+                - 2400
+                - 2690
+              aim: up
+              color: '#ff9a4d'
+              intensity: 0.45
+              reach: 2.2
+            - from:
+                - 2925
+                - 620
+                - 2690
+              to:
+                - 2925
+                - 2400
+                - 2690
+              aim: up
+              color: '#ff9a4d'
+              intensity: 0.45
+              reach: 2.2
+            - from:
+                - 120
+                - 459
+                - 450
+              to:
+                - 120
+                - 459
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.42
+              reach: 1.7
+            - from:
+                - 120
+                - 1509
+                - 450
+              to:
+                - 120
+                - 1509
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.5
+              reach: 1.7
+            - from:
+                - 120
+                - 2559
+                - 450
+              to:
+                - 120
+                - 2559
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.42
+              reach: 1.7
+            - from:
+                - 3530
+                - 459
+                - 450
+              to:
+                - 3530
+                - 459
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.42
+              reach: 1.7
+            - from:
+                - 3530
+                - 1509
+                - 450
+              to:
+                - 3530
+                - 1509
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.5
+              reach: 1.7
+            - from:
+                - 3530
+                - 2559
+                - 450
+              to:
+                - 3530
+                - 2559
+                - 2100
+              aim: all
+              color: '#ff9a4d'
+              intensity: 0.42
+              reach: 1.7
+            - from:
+                - 1180
+                - 2890
+                - 1000
+              to:
+                - 1180
+                - 2890
+                - 2200
+              aim: all
+              color: '#8a6bff'
+              intensity: 0.5
+              reach: 1.7
+            - from:
+                - 2470
+                - 2890
+                - 1000
+              to:
+                - 2470
+                - 2890
+                - 2200
+              aim: all
+              color: '#8a6bff'
+              intensity: 0.5
+              reach: 1.7
+            - from:
+                - 1500
+                - 130
+                - 2560
+              to:
+                - 3100
+                - 130
+                - 2560
+              aim: all
+              color: '#ff7a3a'
+              intensity: 0.35
+              reach: 2.2
+            - from:
+                - 3410
+                - 1050
+                - 1000
+              aim: all
+              color: '#ffc68a'
+              intensity: 0.35
+              reach: 1.6
       - id: sf_stair_hall
         type: stair
         label: STAIR
@@ -2589,19 +2759,11 @@ levels:
         label: TERRACE GARDEN
         origin:
           - 115
-          - 1080
-        size:
-          - 3785
-          - 3190
-      - id: sf_ledge
-        type: steps
-        label: LEDGE
-        origin:
-          - 115
           - 115
         size:
           - 3785
-          - 965
+          - 4155
+        railing: none
       - id: sf_balcony
         type: balcony
         label: BALCONY
@@ -2611,6 +2773,7 @@ levels:
         size:
           - 4000
           - 820
+        railing: none
     stairs:
       - id: st3
         type: ushape
@@ -2702,6 +2865,8 @@ levels:
         sill: 800
         height: 1300
         sheer: true
+        drape: '#b3a48f'
+        rod: brass
         curtain_drop: sill
       - id: D_sf_fam
         type: door
@@ -2711,6 +2876,8 @@ levels:
         width: 1800
         leaf: slide
         sheer: true
+        drape: '#b3a48f'
+        rod: brass
       - id: D_sf_bed
         type: door
         room: sf_bedroom
@@ -2747,107 +2914,126 @@ levels:
         side: south
         offset: 360
         width: 855
-        hinge: end
+        open: 90
     canopies: []
     furniture:
       - room: sf_family_living
+        type: sofa
+        at:
+          - 240
+          - 235
+        size:
+          - 2370
+          - 1640
+        facing: east
+        model: custom/emila_sectional_grey
+      - room: sf_family_living
         type: tv_unit
         at:
-          - 5080
+          - 5057
           - 60
         size:
           - 2600
-          - 397
+          - 420
         facing: west
-        model: custom/hall2_media_wall
+        model: custom/hall2_sage_tv_wall
       - room: sf_family_living
         type: tv
         at:
           - 5390
-          - 530
+          - 430
         size:
           - 1660
           - 40
         facing: west
         mount: 800
       - room: sf_family_living
-        type: sofa
+        type: clock
         at:
-          - 640
-          - 200
+          - 5409
+          - 2216
         size:
-          - 2320
-          - 940
-        facing: east
-        model: custom/vetra_sofa_3
-      - room: sf_family_living
-        type: recliner
-        at:
-          - 3847
-          - 390
-        size:
-          - 1035
-          - 840
-        facing: north
-        turn: 25
-        model: custom/atticus_recliner
+          - 400
+          - 28
+        facing: west
+        mount: 950
+        model: custom/hall2_gold_art
       - room: sf_family_living
         type: coffee_table
         at:
-          - 2250
-          - 810
+          - 2280
+          - 860
         size:
-          - 1100
-          - 550
+          - 1200
+          - 680
         facing: east
-        model: models/classy/zova-coffee-table.glb
+        model: custom/hall2_cream_table
       - room: sf_family_living
         type: rug
         at:
-          - 1700
-          - 180
+          - 1500
+          - 200
         size:
-          - 2100
-          - 2500
-        model: custom/hall2_rug
+          - 2400
+          - 2600
+        model: custom/hall2_ribbed_rug
       - room: sf_family_living
-        type: bean_bag
+        type: ottoman
         at:
-          - 3750
-          - 1750
+          - 3300
+          - 1500
         size:
-          - 859
-          - 860
-        facing: south
-        model: custom/hall2_bean_bag
-        color: '#a65a38'
+          - 524
+          - 524
+        facing: west
+        model: custom/hall2_pouf_sage
+      - room: sf_family_living
+        type: ottoman
+        at:
+          - 3420
+          - 980
+        size:
+          - 444
+          - 444
+        facing: west
+        model: custom/hall2_pouf_cream
       - room: sf_family_living
         type: side_table
         at:
-          - 880
-          - 2560
+          - 540
+          - 2660
         size:
-          - 480
-          - 480
-        model: custom/hall1_side_table
+          - 420
+          - 420
+        model: custom/hall2_drum_table
       - room: sf_family_living
         type: floor_lamp
         at:
-          - 180
-          - 2560
+          - 90
+          - 2680
         size:
-          - 384
-          - 384
-        model: custom/hall_floor_lamp
+          - 419
+          - 419
+        model: custom/hall2_linen_lamp
       - room: sf_family_living
         type: plant
         at:
-          - 3500
-          - 75
+          - 4912
+          - 66
         size:
-          - 340
-          - 340
-        model: custom/plant_fiddle_leaf
+          - 456
+          - 439
+        model: custom/gp_fig_cream
+      - room: sf_family_living
+        type: plant
+        at:
+          - 3930
+          - 170
+        size:
+          - 500
+          - 500
+        turn: 180
+        model: custom/gp_youngpalm_cream
       - room: sf_family_living
         type: feature_wall
         at:
@@ -2857,7 +3043,7 @@ levels:
           - 1050
           - 25
         facing: north
-        color: '#ece6d8'
+        model: custom/hall2_flute_panel
         height: 2400
       - room: sf_family_living
         type: fan
@@ -2871,189 +3057,348 @@ levels:
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 3532
-          - 280
+          - 1225
+          - 2905
+        size:
+          - 1200
+          - 40
+        facing: south
+        mount: 0
+        model: custom/studio_halo_1200
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 1225
+          - 2845
         size:
           - 1200
           - 60
-        facing: west
-        mount: 250
+        facing: south
+        mount: 200
         model: custom/sound_panel_1200
       - room: sf_theatre
-        type: acoustic_panel
+        type: tv
         at:
-          - 3532
-          - 1620
+          - 1210
+          - 2800
         size:
-          - 600
-          - 60
-        facing: west
-        mount: 900
-        model: custom/sound_panel_600
+          - 1230
+          - 40
+        facing: south
+        mount: 1290
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 1330
+          - 58
+          - 509
+        size:
+          - 900
+          - 40
+        facing: east
+        mount: 222
+        model: custom/studio_halo_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 98
+          - 509
+        size:
+          - 900
+          - 60
+        facing: east
+        mount: 200
+        model: custom/sound_panel_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 58
+          - 1609
+        size:
+          - 900
+          - 40
+        facing: east
+        mount: 222
+        model: custom/studio_halo_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 98
+          - 1609
+        size:
+          - 900
+          - 60
+        facing: east
+        mount: 200
+        model: custom/sound_panel_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3552
+          - 509
+        size:
+          - 900
+          - 40
+        facing: west
+        mount: 222
+        model: custom/studio_halo_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3492
+          - 509
+        size:
+          - 900
+          - 60
+        facing: west
+        mount: 200
+        model: custom/sound_panel_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3552
+          - 1609
+        size:
+          - 900
+          - 40
+        facing: west
+        mount: 222
+        model: custom/studio_halo_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3492
+          - 1609
+        size:
+          - 900
+          - 60
+        facing: west
+        mount: 200
+        model: custom/sound_panel_900
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 58
+          - 58
+        size:
+          - 250
+          - 250
+        facing: east
+        mount: 200
+        model: custom/studio_corner
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3342
+          - 58
+        size:
+          - 250
+          - 250
+        facing: north
+        mount: 200
+        model: custom/studio_corner
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 58
+          - 2710
+        size:
+          - 250
+          - 250
+        facing: south
+        mount: 200
+        model: custom/studio_corner
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 3342
+          - 2710
+        size:
+          - 250
+          - 250
+        facing: west
+        mount: 200
+        model: custom/studio_corner
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 1415
           - 58
         size:
           - 450
           - 60
         facing: north
-        mount: 250
+        mount: 200
         model: custom/sound_panel_450
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 1840
+          - 1995
           - 58
         size:
           - 650
           - 60
         facing: north
-        mount: 250
+        mount: 200
         model: custom/sound_panel_650
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 2550
+          - 2773
           - 58
         size:
           - 450
           - 60
         facing: north
-        mount: 250
+        mount: 200
         model: custom/sound_panel_450
       - room: sf_theatre
         type: acoustic_panel
         at:
+          - 1315
           - 58
-          - 130
         size:
-          - 600
-          - 60
-        facing: east
-        mount: 1150
-        model: custom/sound_panel_600
+          - 2010
+          - 40
+        facing: north
+        mount: 200
+        model: custom/studio_equaliser
       - room: sf_theatre
         type: acoustic_panel
         at:
+          - 1405
           - 58
-          - 790
         size:
-          - 900
-          - 60
-        facing: east
-        mount: 250
-        model: custom/sound_panel_900
+          - 1830
+          - 80
+        facing: north
+        mount: 2430
+        model: custom/studio_neon
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 58
-          - 1750
-        size:
-          - 900
-          - 60
-        facing: east
-        mount: 250
-        model: custom/sound_panel_900
-      - room: sf_theatre
-        type: acoustic_panel
-        at:
-          - 625
-          - 620
+          - 1225
+          - 309
         size:
           - 1200
           - 2400
-        facing: east
-        mount: 2690
+        facing: south
+        mount: 2600
         model: custom/sound_cloud_large
       - room: sf_theatre
         type: acoustic_panel
         at:
-          - 925
-          - 1860
+          - 425
+          - 609
         size:
           - 600
           - 1800
-        facing: east
-        mount: 2690
+        facing: south
+        mount: 2600
         model: custom/sound_cloud
       - room: sf_theatre
-        type: tv_unit
+        type: acoustic_panel
         at:
-          - 3180
-          - 430
+          - 2625
+          - 609
         size:
-          - 900
-          - 350
-        facing: west
-      - room: sf_theatre
-        type: tv
-        at:
-          - 3490
-          - 280
-        size:
-          - 1200
-          - 40
-        facing: west
-        mount: 950
-      - room: sf_theatre
-        type: speaker
-        at:
-          - 3280
-          - 140
-        size:
-          - 230
-          - 250
-        facing: west
-        height: 1050
-      - room: sf_theatre
-        type: recliner
-        at:
-          - 1260
-          - 290
-        size:
-          - 1250
-          - 900
-        facing: east
-        seats: 2
-      - room: sf_theatre
-        type: rug
-        at:
-          - 1700
-          - 300
-        size:
-          - 1450
-          - 1200
-        color: '#7a1f28'
-      - room: sf_theatre
-        type: desk
-        at:
-          - 1900
-          - 2360
-        size:
-          - 1692
           - 600
+          - 1800
         facing: south
+        mount: 2600
+        model: custom/sound_cloud
+      - room: sf_theatre
+        type: acoustic_panel
+        at:
+          - 489
+          - 373
+        size:
+          - 2672
+          - 2272
+        facing: south
+        mount: 2660
+        model: custom/studio_ceiling
       - room: sf_theatre
         type: desk
         at:
-          - 2992
-          - 1570
+          - 950
+          - 900
         size:
-          - 780
-          - 600
-        facing: west
+          - 2530
+          - 1900
+        facing: south
+        model: custom/studio_desk
       - room: sf_theatre
         type: chair
         at:
-          - 2360
-          - 1830
+          - 1488
+          - 1440
         size:
-          - 480
-          - 490
+          - 674
+          - 546
+        facing: south
+        turn: 140
+        model: custom/studio_chair
+      - room: sf_theatre
+        type: rug
+        at:
+          - 1075
+          - 760
+        size:
+          - 1500
+          - 1500
+        facing: south
+        model: custom/studio_record_rug
+      - room: sf_theatre
+        type: piano
+        at:
+          - 170
+          - 1010
+        size:
+          - 1068
+          - 420
+        facing: east
+        model: custom/studio_keyboards
+      - room: sf_theatre
+        type: chair
+        at:
+          - 700
+          - 1330
+        size:
+          - 404
+          - 460
+        facing: south
+        model: custom/studio_stool
+      - room: sf_theatre
+        type: piano
+        at:
+          - 330
+          - 2190
+        size:
+          - 466
+          - 476
+        facing: east
+        model: custom/studio_drumpad
+      - room: sf_theatre
+        type: piano
+        at:
+          - 2900
+          - 190
+        size:
+          - 430
+          - 388
         facing: north
-        color: '#3a3a3c'
+        turn: -25
+        model: custom/studio_guitar
+      - room: sf_theatre
+        type: recliner
+        at:
+          - 1700
+          - 200
+        size:
+          - 1035
+          - 840
+        facing: north
+        model: custom/atticus_recliner
       - room: sf_theatre
         type: clock
         at:
@@ -3063,7 +3408,7 @@ levels:
           - 466
           - 348
         facing: west
-        mount: 2130
+        mount: 2330
         model: custom/site_wall_fan
       - room: sf_bedroom
         type: feature_wall
@@ -3251,11 +3596,11 @@ levels:
         type: plant
         at:
           - 3700
-          - 70
+          - 170
         size:
-          - 290
-          - 290
-        height: 1000
+          - 400
+          - 400
+        model: custom/gp_fig_cream
       - room: sf_bedroom
         type: fan
         at:
@@ -3315,21 +3660,40 @@ levels:
       - room: sf_balcony
         type: plant
         at:
-          - 350
           - 400
+          - 480
         size:
           - 400
           - 400
-        height: 900
+        model: custom/gp_boug_yellow
       - room: sf_balcony
         type: plant
         at:
-          - 3650
-          - 400
+          - 800
+          - 320
         size:
           - 400
           - 400
-        height: 900
+        model: custom/gp_bronze_hobnail
+      - room: sf_balcony
+        type: plant
+        at:
+          - 3640
+          - 470
+        size:
+          - 400
+          - 400
+        model: custom/gp_areca_grey
+        turn: 180
+      - room: sf_balcony
+        type: plant
+        at:
+          - 3280
+          - 250
+        size:
+          - 400
+          - 400
+        model: custom/gp_tulsi_mint
       - room: sf_terrace_west
         type: planter
         at:
@@ -3338,35 +3702,53 @@ levels:
         size:
           - 3500
           - 450
-        height: 600
+        model: custom/gp_terrace_planter
+      - room: sf_terrace_west
+        type: plant
+        at:
+          - 570
+          - 3665
+        size:
+          - 400
+          - 400
+        model: custom/gp_lemon_blue
+      - room: sf_terrace_west
+        type: plant
+        at:
+          - 430
+          - 3015
+        size:
+          - 400
+          - 400
+        model: custom/gp_adenium_white_hobnail
+      - room: sf_terrace_west
+        type: plant
+        at:
+          - 3380
+          - 1965
+        size:
+          - 400
+          - 400
+        model: custom/gp_aloe_yellow
+      - room: sf_terrace_west
+        type: plant
+        at:
+          - 3400
+          - 2615
+        size:
+          - 400
+          - 400
+        model: custom/gp_golddust_marble
       - room: sf_terrace_west
         type: bench
         at:
           - 585
-          - 1420
+          - 2385
         size:
           - 1400
           - 450
         facing: south
         model: classy/oslo-bench-2093
-      - room: sf_terrace_west
-        type: plant
-        at:
-          - 385
-          - 2820
-        size:
-          - 500
-          - 500
-        height: 1400
-      - room: sf_terrace_west
-        type: plant
-        at:
-          - 3485
-          - 920
-        size:
-          - 500
-          - 500
-        height: 1400
   - id: TR
     name: Roof terrace
     elevation: 9000
@@ -3436,18 +3818,7 @@ levels:
         height: 2200
         leaf: false
     canopies: []
-    pergolas:
-      - id: pergola_roof
-        origin:
-          - 900
-          - 4600
-        size:
-          - 4300
-          - 2700
-        z: 2600
-        beam: 120
-        spacing: 850
-        glass: false
+    pergolas: []
 outbuildings:
   - id: driveway
     label: DRIVEWAY
@@ -3480,12 +3851,13 @@ facade_features:
     type: stone_pillar
     origin:
       - 5410
-      - -480
+      - -1250
     size:
-      - 520
-      - 480
-    z: 0
-    height: 8900
+      - 320
+      - 350
+    z: -400
+    height: 7850
+    finish: ledgestone
   - id: porch_column
     type: column
     origin:
@@ -3496,19 +3868,514 @@ facade_features:
       - 230
     z: -115
     height: 2965
+  - id: band_1f
+    type: box
+    origin:
+      - -650
+      - -600
+    size:
+      - 6060
+      - 600
+    z: 2190
+    height: 150
+    finish: '#27130e'
+  - id: shade_1f
+    type: box
+    origin:
+      - -600
+      - -600
+    size:
+      - 3130
+      - 600
+    z: 5440
+    height: 60
+  - id: shade_1f_edge
+    type: box
+    origin:
+      - -615
+      - -615
+    size:
+      - 3155
+      - 615
+    z: 5500
+    height: 130
+    finish: '#27130e'
+  - id: fin_1f
+    type: ladder
+    origin:
+      - 2440
+      - -610
+    size:
+      - 90
+      - 610
+    z: 2340
+    height: 3100
+    count: 8
+    finish: '#27130e'
+  - id: panel_1f
+    type: box
+    origin:
+      - 2530
+      - -30
+    size:
+      - 1950
+      - 30
+    z: 2340
+    height: 3170
+    finish: laterite
+    solid: false
+  - id: parapet_2f_front
+    type: box
+    origin:
+      - 0
+      - 0
+    size:
+      - 5410
+      - 150
+    z: 5850
+    height: 1000
+  - id: parapet_2f_west
+    type: box
+    origin:
+      - 0
+      - 150
+    size:
+      - 150
+      - 4060
+    z: 5850
+    height: 1000
+  - id: parapet_2f_east
+    type: box
+    origin:
+      - 3785
+      - 150
+    size:
+      - 115
+      - 2410
+    z: 5850
+    height: 1000
+  - id: rail_2f_front
+    type: rail
+    origin:
+      - 0
+      - 25
+    size:
+      - 4800
+      - 90
+    z: 6850
+    height: 300
+    count: 6
+    finish: '#27130e'
+  - id: rail_2f_west
+    type: rail
+    origin:
+      - 25
+      - 115
+    size:
+      - 90
+      - 4095
+    z: 6850
+    height: 300
+    count: 5
+    finish: '#27130e'
+  - id: pillar_upper_back
+    type: box
+    origin:
+      - 5410
+      - -900
+    size:
+      - 320
+      - 900
+    z: 5390
+    height: 2060
+    finish: ledgestone
+  - id: pillar_lower_back
+    type: box
+    origin:
+      - 5410
+      - -900
+    size:
+      - 320
+      - 900
+    z: -400
+    height: 3450
+    finish: ledgestone
+  - id: pillar_slot_back
+    type: box
+    origin:
+      - 5410
+      - -60
+    size:
+      - 320
+      - 60
+    z: 3050
+    height: 2340
+    finish: ledgestone
+  - id: pillar_slot_guard
+    type: box
+    origin:
+      - 5560
+      - -900
+    size:
+      - 20
+      - 840
+    z: 3050
+    height: 1000
+    finish: balustrade
+  - id: pillar_cap
+    type: box
+    origin:
+      - 5380
+      - -1280
+    size:
+      - 380
+      - 1310
+    z: 7450
+    height: 60
+    finish: '#27130e'
+  - id: porch_beam
+    type: box
+    origin:
+      - 5730
+      - 0
+    size:
+      - 4465
+      - 230
+    z: 2610
+    height: 240
+    solid: false
+  - id: terrace_planks_1
+    type: box
+    origin:
+      - 7850
+      - -1330
+    size:
+      - 2490
+      - 40
+    z: 3300
+    height: 262
+    finish: '#32170f'
+  - id: terrace_planks_2
+    type: box
+    origin:
+      - 7850
+      - -1330
+    size:
+      - 2490
+      - 40
+    z: 3574
+    height: 262
+    finish: '#32170f'
+  - id: terrace_planks_3
+    type: box
+    origin:
+      - 7850
+      - -1330
+    size:
+      - 2490
+      - 40
+    z: 3848
+    height: 262
+    finish: '#32170f'
+  - id: terrace_parapet_s
+    type: box
+    origin:
+      - 7850
+      - -1290
+    size:
+      - 2345
+      - 100
+    z: 2850
+    height: 1150
+  - id: terrace_parapet_e
+    type: box
+    origin:
+      - 10095
+      - -1190
+    size:
+      - 100
+      - 5460
+    z: 2850
+    height: 1150
+  - id: terrace_glass
+    type: box
+    origin:
+      - 5730
+      - -1250
+    size:
+      - 2080
+      - 20
+    z: 3000
+    height: 1000
+    finish: balustrade
+  - id: terrace_glass_cap
+    type: box
+    origin:
+      - 5730
+      - -1260
+    size:
+      - 2080
+      - 40
+    z: 4000
+    height: 40
+    finish: frame
+  - id: corner_rail_1
+    type: box
+    origin:
+      - 10340
+      - -1330
+    size:
+      - 610
+      - 70
+    z: 3400
+    height: 90
+    finish: '#27130e'
+  - id: corner_rail_2
+    type: box
+    origin:
+      - 10340
+      - -1330
+    size:
+      - 610
+      - 70
+    z: 3690
+    height: 90
+    finish: '#27130e'
+  - id: corner_rail_3
+    type: box
+    origin:
+      - 10340
+      - -1330
+    size:
+      - 610
+      - 70
+    z: 3980
+    height: 90
+    finish: '#27130e'
+  - id: corner_side_1
+    type: box
+    origin:
+      - 10880
+      - -1260
+    size:
+      - 70
+      - 900
+    z: 3400
+    height: 90
+    finish: '#27130e'
+  - id: corner_side_2
+    type: box
+    origin:
+      - 10880
+      - -1260
+    size:
+      - 70
+      - 900
+    z: 3690
+    height: 90
+    finish: '#27130e'
+  - id: corner_side_3
+    type: box
+    origin:
+      - 10880
+      - -1260
+    size:
+      - 70
+      - 900
+    z: 3980
+    height: 90
+    finish: '#27130e'
+  - id: corner_back_1
+    type: box
+    origin:
+      - 10195
+      - -430
+    size:
+      - 755
+      - 70
+    z: 3400
+    height: 90
+    finish: '#27130e'
+  - id: corner_back_2
+    type: box
+    origin:
+      - 10195
+      - -430
+    size:
+      - 755
+      - 70
+    z: 3690
+    height: 90
+    finish: '#27130e'
+  - id: corner_back_3
+    type: box
+    origin:
+      - 10195
+      - -430
+    size:
+      - 755
+      - 70
+    z: 3980
+    height: 90
+    finish: '#27130e'
+  - id: bath_window_box
+    type: surround
+    origin:
+      - 5700
+      - 70
+    size:
+      - 230
+      - 2580
+    z: 4790
+    height: 770
+    border: 150
+  - id: canopy_porch
+    type: glass_canopy
+    origin:
+      - 5750
+      - -2450
+    size:
+      - 5250
+      - 1200
+    z: 3060
+    height: 110
+    grid:
+      - 4
+      - 1
+    overhang:
+      - 60
+      - 130
+      - 200
+      - 0
+  - id: canopy_terrace
+    type: glass_canopy
+    origin:
+      - 5870
+      - -1300
+    size:
+      - 5060
+      - 4750
+    z: 5880
+    height: 130
+    grid:
+      - 6
+      - 5
+    overhang:
+      - 120
+      - 350
+      - 300
+      - 0
+    posts:
+      - - 7850
+        - -1240
+        - 3000
+      - - 10145
+        - -1240
+        - 3000
+      - - 10145
+        - 1500
+        - 4000
+  - id: rail_2f_balcony
+    type: rail
+    origin:
+      - 5900
+      - 3450
+    size:
+      - 4000
+      - 40
+    z: 6000
+    height: 1050
+    count: 4
+    bars: 110
+    finish: '#35211b'
+  - id: roof_edge
+    type: box
+    origin:
+      - 5680
+      - 3400
+    size:
+      - 5250
+      - 870
+    z: 9000
+    height: 130
+  - id: roof_fascia
+    type: box
+    origin:
+      - 5680
+      - 3400
+    size:
+      - 5250
+      - 100
+    z: 9130
+    height: 900
+    finish: '#27130e'
+  - id: lift_head
+    type: box
+    origin:
+      - 3870
+      - 2500
+    size:
+      - 1810
+      - 1800
+    z: 8900
+    height: 2050
+  - id: lift_head_cap
+    type: box
+    origin:
+      - 3820
+      - 2450
+    size:
+      - 1910
+      - 1900
+    z: 10950
+    height: 90
+    finish: '#27130e'
+  - id: roof_sheet
+    type: box
+    origin:
+      - 1100
+      - 2400
+    size:
+      - 2770
+      - 5500
+    z: 10500
+    height: 50
+    finish: '#4b5157'
+  - id: roof_sheet_post_1
+    type: box
+    origin:
+      - 1130
+      - 4300
+    size:
+      - 60
+      - 60
+    z: 9000
+    height: 1500
+    finish: '#4b5157'
+  - id: roof_sheet_post_2
+    type: box
+    origin:
+      - 1130
+      - 7800
+    size:
+      - 60
+      - 60
+    z: 9000
+    height: 1500
+    finish: '#4b5157'
 context_buildings:
   - id: west_neighbour
     origin:
-      - -9800
-      - -1200
+      - -10300
+      - 0
     size:
       - 8000
       - 12400
     height: 9000
   - id: east_neighbour
     origin:
-      - 13400
-      - -1200
+      - 12600
+      - 0
     size:
       - 8000
       - 12400
@@ -3523,166 +4390,6 @@ garden:
       - 300
       - 150
     facing: east
-  - type: tree
-    at:
-      - 2133
-      - -2600
-    size:
-      - 2600
-      - 2600
-    height: 5200
-  - type: flower_bed
-    at:
-      - 355
-      - -1000
-    size:
-      - 4200
-      - 700
-  - type: hedge
-    at:
-      - -1700
-      - -1100
-    size:
-      - 500
-      - 14000
-    height: 1600
-  - type: hedge
-    at:
-      - 12050
-      - -300
-    size:
-      - 600
-      - 13200
-    height: 1800
-  - type: shrub
-    at:
-      - 4503
-      - -3500
-    size:
-      - 2700
-      - 2700
-  - type: shrub
-    at:
-      - 4621
-      - -1900
-    size:
-      - 2250
-      - 2250
-  - type: shrub
-    at:
-      - -600
-      - -800
-    size:
-      - 2100
-      - 2100
-  - type: bush
-    at:
-      - 829
-      - -3600
-    size:
-      - 2400
-      - 2400
-  - type: bush
-    at:
-      - 3318
-      - -1300
-    size:
-      - 2160
-      - 2160
-  - type: fern
-    at:
-      - 711
-      - -2000
-    size:
-      - 2200
-      - 2200
-  - type: fern
-    at:
-      - 3199
-      - -3700
-    size:
-      - 2000
-      - 2000
-  - type: fern
-    at:
-      - 1540
-      - -900
-    size:
-      - 1800
-      - 1800
-  - type: calathea
-    at:
-      - 4917
-      - -700
-    size:
-      - 1900
-      - 1900
-  - type: wildflower
-    at:
-      - 1303
-      - -3300
-    size:
-      - 2420
-      - 2420
-  - type: wildflower
-    at:
-      - 3555
-      - -2600
-    size:
-      - 2640
-      - 2640
-  - type: wildflower
-    at:
-      - 2370
-      - -1600
-    size:
-      - 2200
-      - 2200
-  - type: flower_bed
-    at:
-      - 355
-      - -1900
-    size:
-      - 2600
-      - 600
-    color: '#e8e4f0'
-  - type: tree
-    at:
-      - -600
-      - -3000
-    size:
-      - 2000
-      - 2000
-    height: 4200
-  - type: palm
-    at:
-      - 5095
-      - -4000
-    size:
-      - 1800
-      - 1800
-    height: 5500
-  - type: bush
-    at:
-      - 11760
-      - -3800
-    size:
-      - 1920
-      - 1920
-  - type: bush
-    at:
-      - 11760
-      - -2700
-    size:
-      - 1920
-      - 1920
-  - type: bush
-    at:
-      - 11760
-      - -1600
-    size:
-      - 1920
-      - 1920
   - type: paver
     at:
       - 5332
@@ -4187,7 +4894,7 @@ garden:
     level: GF
     z: 0
     at:
-      - 11832
+      - 11150
       - -850
     size:
       - 2925
@@ -4198,46 +4905,13 @@ garden:
     level: GF
     z: 0
     at:
-      - 11832
+      - 11150
       - 2075
     size:
       - 2925
       - 50
     facing: west
     model: custom/concept_slat_fence
-  - type: planter
-    level: GF
-    z: -115
-    at:
-      - 7250
-      - 2560
-    size:
-      - 620
-      - 260
-    facing: south
-    model: custom/plant_trough_snake
-  - type: planter
-    level: GF
-    z: -115
-    at:
-      - 9450
-      - 2560
-    size:
-      - 620
-      - 260
-    facing: south
-    model: custom/plant_trough_calathea
-  - type: plant
-    level: GF
-    z: -115
-    at:
-      - 11350
-      - 3500
-    size:
-      - 340
-      - 340
-    facing: south
-    model: custom/plant_areca
   - type: jali
     level: GF
     z: 1800
@@ -4260,6 +4934,425 @@ garden:
       - 30
     height: 680
     facing: east
+  - type: plant
+    at:
+      - -750
+      - -3950
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia_pink
+    turn: 160
+  - type: plant
+    at:
+      - 50
+      - -4000
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia
+    turn: 310
+  - type: plant
+    at:
+      - 850
+      - -3950
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia_pink
+    turn: 200
+  - type: plant
+    at:
+      - 1650
+      - -3950
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia
+    turn: 40
+  - type: plant
+    at:
+      - -350
+      - -3300
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia
+    turn: 10
+  - type: plant
+    at:
+      - 2750
+      - -3900
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia
+    turn: 230
+  - type: plant
+    at:
+      - 3500
+      - -3950
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia_pink
+    turn: 30
+  - type: plant
+    at:
+      - 4850
+      - -3950
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_ruellia_pink
+    turn: 120
+  - type: plant
+    at:
+      - -850
+      - -2900
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_cordyline
+    turn: 150
+  - type: plant
+    at:
+      - 3350
+      - -3050
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_sapling
+    turn: 240
+  - type: plant
+    at:
+      - 5080
+      - -3420
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_yellow_pot
+    turn: 100
+  - type: plant
+    at:
+      - 2500
+      - -3050
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_spider
+    turn: 50
+  - type: plant
+    at:
+      - 11330
+      - -3850
+    z: -220
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_ball
+  - type: plant
+    at:
+      - 12250
+      - -3950
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_own_yellow
+  - type: plant
+    at:
+      - 12700
+      - -3600
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_croton
+  - type: plant
+    at:
+      - 13500
+      - -3900
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_dracaena
+  - type: plant
+    at:
+      - -450
+      - -2350
+    z: 420
+    size:
+      - 400
+      - 400
+    model: custom/gp_tree_arecanut
+    turn: 260
+  - type: plant
+    at:
+      - 250
+      - -2500
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_heliconia
+    turn: 330
+  - type: plant
+    at:
+      - 1250
+      - -3150
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_ixora
+    turn: 200
+  - type: plant
+    at:
+      - 1950
+      - -2950
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_croton
+    turn: 260
+  - type: plant
+    at:
+      - 4250
+      - -3700
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_croton
+    turn: 130
+  - type: plant
+    at:
+      - 4550
+      - -3000
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_ixora
+    turn: 50
+  - type: plant
+    at:
+      - 3950
+      - -2750
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_dracaena
+    turn: 60
+  - type: plant
+    at:
+      - 4550
+      - -2000
+    z: 122
+    size:
+      - 400
+      - 400
+    model: custom/gp_tree_frangipani
+    turn: 330
+  - type: plant
+    at:
+      - 5000
+      - -2150
+    z: 106
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_fern
+    turn: 90
+  - type: plant
+    at:
+      - 1050
+      - -2350
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_spider
+    turn: 320
+  - type: plant
+    at:
+      - 900
+      - -2150
+    z: 368
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_cover
+  - type: plant
+    at:
+      - 2100
+      - -2150
+    z: 368
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_cover
+  - type: plant
+    at:
+      - 3250
+      - -2150
+    z: 106
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_cover
+  - type: plant
+    at:
+      - -1000
+      - -4230
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 290
+  - type: plant
+    at:
+      - 450
+      - -4230
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+  - type: plant
+    at:
+      - 1250
+      - -4230
+    z: 405
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 200
+  - type: plant
+    at:
+      - 2300
+      - -4230
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 350
+  - type: plant
+    at:
+      - 3150
+      - -4230
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 180
+  - type: plant
+    at:
+      - 3950
+      - -4230
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 20
+  - type: plant
+    at:
+      - 4550
+      - -4230
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 260
+  - type: plant
+    at:
+      - 5350
+      - -4230
+    z: 105
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 100
+  - type: plant
+    at:
+      - 14300
+      - -3800
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_ixora
+  - type: plant
+    at:
+      - 12000
+      - -4230
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 120
+  - type: plant
+    at:
+      - 13050
+      - -4230
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 90
+  - type: plant
+    at:
+      - 13950
+      - -4230
+    z: -390
+    size:
+      - 400
+      - 400
+    model: custom/gp_bed_grass
+    turn: 270
+  - type: plant
+    at:
+      - 5000
+      - -430
+    z: 130
+    size:
+      - 400
+      - 400
+    model: custom/gp_croton_black
+  - type: plant
+    at:
+      - 4350
+      - -420
+    z: 130
+    size:
+      - 400
+      - 400
+    model: custom/gp_adenium_pink_black
 finishes:
   floors: cream marble-look vitrified tiles in living, dining, hall and bedrooms; white tiles in the kitchen; black granite stair treads
   walls: white emulsion, wallpapered feature walls, timber slat panelling in the hall
@@ -4270,6 +5363,20 @@ site:
   plot_boundary: []
   setbacks: {}
   neighbours: houses directly on both sides (the villa is in a row)
+  front:
+    road_edge: -4560
+    road_level: 30
+    road_fall: -0.075
+    driveway:
+      - 5710
+      - 10800
+    boundary:
+      - -1200
+      - 11200
+    kerb_step: 2150
+    kerb_tops:
+      - 280
+      - -30
 schedule:
   doors: []
   windows: []

@@ -308,146 +308,6 @@ library:
     tags:
       - sit-out
     color_slots: []
-  custom/plant_areca:
-    name: Areca Palm
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_areca.glb
-    size:
-      - 340
-      - 340
-    height: 1400
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_zz:
-    name: ZZ Plant
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_zz.glb
-    size:
-      - 300
-      - 300
-    height: 790
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_pothos:
-    name: Pothos
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_pothos.glb
-    size:
-      - 240
-      - 240
-    height: 280
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_fiddle_leaf:
-    name: Fiddle Leaf Fig
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_fiddle_leaf.glb
-    size:
-      - 340
-      - 340
-    height: 1240
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_peace_lily:
-    name: Peace Lily
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_peace_lily.glb
-    size:
-      - 280
-      - 280
-    height: 870
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_snake:
-    name: Snake Plant
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_snake.glb
-    size:
-      - 340
-      - 340
-    height: 980
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_monstera:
-    name: Monstera
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_monstera.glb
-    size:
-      - 360
-      - 360
-    height: 870
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_fern_stand:
-    name: Boston Fern on Stand
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_fern_stand.glb
-    size:
-      - 340
-      - 340
-    height: 700
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_string_pot:
-    name: Trailing Pot
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_string_pot.glb
-    size:
-      - 200
-      - 200
-    height: 240
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
-  custom/plant_small_green:
-    name: Small Green Pot
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_small_green.glb
-    size:
-      - 200
-      - 200
-    height: 260
-    fit: none
-    tags:
-      - sit-out
-    color_slots: []
   custom/plant_hanging:
     name: Hanging Fern Basket
     category: decor
@@ -463,33 +323,757 @@ library:
     tags:
       - sit-out
     color_slots: []
-  custom/plant_trough_snake:
-    name: Trough with Snake Plant and Fern
+  custom/gp_bigpalm_fluted:
+    name: Tall Feather Palm in White Fluted Pot
     category: decor
-    type: planter
+    type: plant
     collection: custom
-    file: models/custom/plant_trough_snake.glb
+    file: models/custom/gp_bigpalm_fluted.glb
     size:
-      - 620
-      - 260
-    height: 500
+      - 500
+      - 500
+    height: 2660
     fit: none
+    keep_origin: true
+    use_mount: true
     tags:
-      - sit-out
+      - garden
     color_slots: []
-  custom/plant_trough_calathea:
-    name: Trough with Calathea and Fern
+  custom/gp_youngpalm_cream:
+    name: Young Palm in Cream Banded Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_youngpalm_cream.glb
+    size:
+      - 500
+      - 500
+    height: 1292
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_areca_fluted:
+    name: Areca Palm in White Fluted Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_areca_fluted.glb
+    size:
+      - 500
+      - 500
+    height: 1709
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_adenium_big_stone:
+    name: Old Desert Rose in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_adenium_big_stone.glb
+    size:
+      - 500
+      - 500
+    height: 1202
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_adenium_pink_black:
+    name: Pink Desert Rose in Black Marble Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_adenium_pink_black.glb
+    size:
+      - 500
+      - 500
+    height: 1238
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_adenium_pink_stone:
+    name: Pink Desert Rose in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_adenium_pink_stone.glb
+    size:
+      - 500
+      - 500
+    height: 1200
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_adenium_pink2_stone:
+    name: Pink Desert Rose (bushy) in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_adenium_pink2_stone.glb
+    size:
+      - 500
+      - 500
+    height: 965
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_adenium_white_hobnail:
+    name: White Desert Rose in Hobnail Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_adenium_white_hobnail.glb
+    size:
+      - 422
+      - 379
+    height: 786
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_zz_stone:
+    name: ZZ Plant in Stone Grey Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_zz_stone.glb
+    size:
+      - 500
+      - 500
+    height: 797
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_zz_speckle:
+    name: ZZ Plant in Black Speckled Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_zz_speckle.glb
+    size:
+      - 500
+      - 500
+    height: 834
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_golddust_marble:
+    name: Gold Dust Dracaena in White Marble Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_golddust_marble.glb
+    size:
+      - 500
+      - 500
+    height: 703
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_lemon_blue:
+    name: Lemon Striped Dracaena in Blue Crackle Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_lemon_blue.glb
+    size:
+      - 500
+      - 500
+    height: 928
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_snake_stone:
+    name: Snake Plant in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_snake_stone.glb
+    size:
+      - 321
+      - 379
+    height: 922
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_alocasia_damask:
+    name: Alocasia in Cream Damask Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_alocasia_damask.glb
+    size:
+      - 500
+      - 500
+    height: 639
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_birkin_mint:
+    name: Birkin in Mint Leaf Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_birkin_mint.glb
+    size:
+      - 500
+      - 425
+    height: 481
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_aglao_stone:
+    name: Pink Aglaonema in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_aglao_stone.glb
+    size:
+      - 469
+      - 445
+    height: 378
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bronze_hobnail:
+    name: Bronze Philodendron in Hobnail Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bronze_hobnail.glb
+    size:
+      - 500
+      - 500
+    height: 496
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_aloe_yellow:
+    name: Aloe in Yellow Combed Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_aloe_yellow.glb
+    size:
+      - 500
+      - 500
+    height: 613
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_split_stone:
+    name: Split-leaf Philodendron in Stone Grey Bowl
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_split_stone.glb
+    size:
+      - 500
+      - 500
+    height: 593
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_boug_yellow:
+    name: Bougainvillea in Yellow Combed Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_boug_yellow.glb
+    size:
+      - 500
+      - 500
+    height: 1178
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_areca_damask:
+    name: Areca Palm in Cream Damask Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_areca_damask.glb
+    size:
+      - 500
+      - 500
+    height: 1339
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_areca_grey:
+    name: Small Areca in Grey Banded Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_areca_grey.glb
+    size:
+      - 500
+      - 500
+    height: 1047
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_areca_small_fluted:
+    name: Small Areca in White Fluted Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_areca_small_fluted.glb
+    size:
+      - 500
+      - 500
+    height: 1267
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_tulsi_mint:
+    name: Tulsi in Mint Leaf Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_tulsi_mint.glb
+    size:
+      - 423
+      - 425
+    height: 559
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_croton_black:
+    name: Croton in Black Marble Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_croton_black.glb
+    size:
+      - 500
+      - 500
+    height: 737
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_fig_cream:
+    name: Fiddle Leaf Fig in Cream Banded Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_fig_cream.glb
+    size:
+      - 456
+      - 439
+    height: 1513
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_fig_fluted:
+    name: Fiddle Leaf Fig in White Fluted Pot
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_fig_fluted.glb
+    size:
+      - 456
+      - 439
+    height: 1611
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_wall_garden:
+    name: Wall Grid with Ten Teal Pots
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_wall_garden.glb
+    size:
+      - 1500
+      - 150
+    height: 962
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_terrace_planter:
+    name: White Terrace Planter with Flowers
     category: decor
     type: planter
     collection: custom
-    file: models/custom/plant_trough_calathea.glb
+    file: models/custom/gp_terrace_planter.glb
     size:
-      - 620
-      - 260
-    height: 500
+      - 3500
+      - 450
+    height: 1219
     fit: none
+    keep_origin: true
+    use_mount: true
     tags:
-      - sit-out
+      - garden
+    color_slots: []
+  custom/gp_herbs:
+    name: Kitchen Pots in a Row
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_herbs.glb
+    size:
+      - 750
+      - 250
+    height: 365
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_ruellia:
+    name: Purple Flowering Shrub (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_ruellia.glb
+    size:
+      - 1752
+      - 1680
+    height: 770
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_ruellia_pink:
+    name: Pink and Purple Flowering Shrub (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_ruellia_pink.glb
+    size:
+      - 1466
+      - 1511
+    height: 639
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_sapling:
+    name: Young Tree by the Window (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_sapling.glb
+    size:
+      - 1047
+      - 966
+    height: 1336
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_cordyline:
+    name: Bronze Cordyline (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_cordyline.glb
+    size:
+      - 1174
+      - 1188
+    height: 1322
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_yellow_pot:
+    name: Yellow Flowers in Brown Pot (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_yellow_pot.glb
+    size:
+      - 367
+      - 366
+    height: 698
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_own_yellow:
+    name: Yellow Strap-leaved Plant (existing)
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_own_yellow.glb
+    size:
+      - 948
+      - 871
+    height: 347
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_ixora:
+    name: Ixora Bush
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_ixora.glb
+    size:
+      - 1262
+      - 1302
+    height: 509
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_croton:
+    name: Croton Bush
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_croton.glb
+    size:
+      - 1330
+      - 1365
+    height: 518
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_heliconia:
+    name: Heliconia Clump
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_heliconia.glb
+    size:
+      - 1793
+      - 1766
+    height: 1587
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_fern:
+    name: Fern Clump
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_fern.glb
+    size:
+      - 1037
+      - 1023
+    height: 391
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_spider:
+    name: Spider Lily
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_spider.glb
+    size:
+      - 1155
+      - 1163
+    height: 736
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_grass:
+    name: Mondo Grass
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_grass.glb
+    size:
+      - 699
+      - 728
+    height: 153
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_cover:
+    name: Ground Cover with Yellow Flowers
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_cover.glb
+    size:
+      - 1230
+      - 633
+    height: 95
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_dracaena:
+    name: Striped Dracaena Clump
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_dracaena.glb
+    size:
+      - 987
+      - 988
+    height: 619
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_tree_frangipani:
+    name: Frangipani Tree
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_tree_frangipani.glb
+    size:
+      - 1924
+      - 1895
+    height: 2755
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_tree_arecanut:
+    name: Arecanut Palm
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_tree_arecanut.glb
+    size:
+      - 3211
+      - 3044
+    height: 5032
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
+    color_slots: []
+  custom/gp_bed_ball:
+    name: Clipped Ball Bush
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/gp_bed_ball.glb
+    size:
+      - 1011
+      - 1025
+    height: 933
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - garden
     color_slots: []
   custom/hall_console:
     name: Dining Console
@@ -869,34 +1453,6 @@ library:
       - bedroom
       - kids
       - oak
-  custom/hall1_library:
-    name: Oak Library Wall with Lit Shelves
-    category: storage
-    type: shelf
-    collection: custom
-    file: models/custom/hall1_library.glb
-    size:
-      - 2600
-      - 459
-    height: 2640
-    fit: none
-    lights:
-      bulb0:
-        intensity: 4
-        color: '#ffd2a0'
-        distance: 2.6
-        room: true
-        beam: down
-      bulb1:
-        intensity: 4
-        color: '#ffd2a0'
-        distance: 2.6
-        room: true
-        beam: down
-    tags:
-      - hall
-      - study
-      - oak
   custom/hall1_desk:
     name: Oak Study Desk for Two
     category: tables
@@ -925,61 +1481,204 @@ library:
       - hall
       - study
       - oak
-  custom/hall1_reading_chair:
-    name: Oak Reading Chair
-    category: armchairs
+  custom/hall1_wing_chair:
+    name: Cream Boucle Wing Chair
+    category: seating
     type: armchair
     collection: custom
-    file: models/custom/hall1_reading_chair.glb
+    file: models/custom/hall1_wing_chair.glb
     size:
-      - 722
-      - 753
-    height: 955
+      - 872
+      - 878
+    height: 1058
     fit: none
-    color_slots:
-      - Fabric
     tags:
       - hall
-      - study
-      - oak
-  custom/hall1_side_table:
-    name: Round Walnut Side Table
-    category: tables
-    type: side_table
+      - prayer
+  custom/hall1_jute_pouf:
+    name: Braided Jute Pouf
+    category: seating
+    type: ottoman
     collection: custom
-    file: models/custom/hall1_side_table.glb
+    file: models/custom/hall1_jute_pouf.glb
     size:
-      - 480
-      - 480
-    height: 602
+      - 469
+      - 469
+    height: 305
     fit: none
     tags:
       - hall
-      - walnut
-  custom/hall1_prints:
-    name: Pair of Botanical Prints
+      - prayer
+  custom/hall1_shag_rug:
+    name: Cream Shaggy Rug 160x110
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/hall1_shag_rug.glb
+    size:
+      - 1646
+      - 1144
+    height: 30
+    fit: none
+    tags:
+      - hall
+      - prayer
+  custom/hall1_floor_cushion:
+    name: Round Tufted Floor Cushion with Throw
+    category: seating
+    type: lounger
+    collection: custom
+    file: models/custom/hall1_floor_cushion.glb
+    size:
+      - 1137
+      - 1243
+    height: 668
+    fit: none
+    tags:
+      - hall
+      - nook
+  custom/hall1_nook_shelves:
+    name: Lit Walnut Shelves with Plants and Books
     category: decor
     type: clock
     collection: custom
-    file: models/custom/hall1_prints.glb
+    file: models/custom/hall1_nook_shelves.glb
     size:
-      - 990
-      - 22
-    height: 600
+      - 1196
+      - 352
+    height: 1320
+    fit: none
+    use_mount: true
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.2
+        room: true
+        beam: down
+      bulb1:
+        intensity: 2
+        color: '#ffd2a0'
+        distance: 2
+        room: true
+        beam: down
+    tags:
+      - hall
+      - nook
+  custom/hall1_nook_table:
+    name: Two-tier Marble Side Table with Hydrangeas
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/hall1_nook_table.glb
+    size:
+      - 364
+      - 351
+    height: 848
+    fit: none
+    tags:
+      - hall
+      - nook
+  custom/hall1_nook_lamp:
+    name: Brass Reading Floor Lamp
+    category: lighting
+    type: floor_lamp
+    collection: custom
+    file: models/custom/hall1_nook_lamp.glb
+    size:
+      - 547
+      - 315
+    height: 1468
+    fit: none
+    lights:
+      bulb0:
+        intensity: 3
+        color: '#ffd2a0'
+        distance: 2.2
+        room: true
+        beam: down
+    tags:
+      - hall
+      - nook
+  custom/hall1_prayer_wall:
+    name: Prayer Wall with the Existing Glass-door Cabinet
+    category: storage
+    type: sideboard
+    collection: custom
+    file: models/custom/hall1_prayer_wall.glb
+    size:
+      - 1328
+      - 529
+    height: 2640
+    fit: none
+    tags:
+      - hall
+      - prayer
+  custom/hall1_snake_basket:
+    name: Snake Plant in Woven Basket
+    category: decor
+    type: plant
+    collection: custom
+    file: models/custom/hall1_snake_basket.glb
+    size:
+      - 270
+      - 270
+    height: 685
+    fit: none
+    tags:
+      - hall
+      - prayer
+  custom/hall1_miro_mirror:
+    name: Miro Upholstered Organic Floor Mirror - Rust Boucle
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/hall1_miro_mirror.glb
+    size:
+      - 730
+      - 53
+    height: 1840
     fit: none
     use_mount: true
     tags:
       - hall
-      - study
-  custom/hall2_media_wall:
-    name: Media Wall with Travertine and Walnut Fins
+      - oak
+  custom/hall1_organ:
+    name: Existing Electronic Organ
+    category: decor
+    type: piano
+    collection: custom
+    file: models/custom/hall1_organ.glb
+    size:
+      - 1212
+      - 520
+    height: 922
+    fit: none
+    tags:
+      - hall
+  custom/hall1_lift_trim:
+    name: Teak Border for the Lift Panel
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/hall1_lift_trim.glb
+    size:
+      - 1190
+      - 34
+    height: 2420
+    fit: none
+    use_mount: true
+    tags:
+      - hall
+  custom/hall2_sage_tv_wall:
+    name: Sage and Oak Floating TV Wall
     category: storage
     type: tv_unit
     collection: custom
-    file: models/custom/hall2_media_wall.glb
+    file: models/custom/hall2_sage_tv_wall.glb
     size:
       - 2600
-      - 397
+      - 420
     height: 2640
     fit: none
     lights:
@@ -995,39 +1694,142 @@ library:
         distance: 2.6
         room: true
         beam: down
+      led0:
+        intensity: 1.6
+        color: '#ffc68a'
+        distance: 1.6
+        room: true
+      led1:
+        intensity: 1.6
+        color: '#ffc68a'
+        distance: 1.6
+        room: true
     tags:
       - hall
       - tv
-      - walnut
-  custom/hall2_rug:
-    name: Contour Line Rug
+      - sage
+  custom/hall2_gold_art:
+    name: Gold Vein Abstract 40x90
+    category: decor
+    type: clock
+    collection: custom
+    file: models/custom/hall2_gold_art.glb
+    size:
+      - 400
+      - 28
+    height: 900
+    fit: none
+    use_mount: true
+    tags:
+      - hall
+      - art
+  custom/hall2_flute_panel:
+    name: Fluted Beige Panel 1050
+    category: decor
+    type: feature_wall
+    collection: custom
+    file: models/custom/hall2_flute_panel.glb
+    size:
+      - 1050
+      - 25
+    height: 2400
+    fit: none
+    tags:
+      - hall
+      - sage
+  custom/hall2_cream_table:
+    name: Cream Stone Two-tier Coffee Table
+    category: tables
+    type: coffee_table
+    collection: custom
+    file: models/custom/hall2_cream_table.glb
+    size:
+      - 1200
+      - 680
+    height: 536
+    fit: none
+    tags:
+      - hall
+      - cream
+  custom/hall2_ribbed_rug:
+    name: Ribbed Cream Wool Rug
     category: decor
     type: rug
     collection: custom
-    file: models/custom/hall2_rug.glb
+    file: models/custom/hall2_ribbed_rug.glb
     size:
-      - 2200
-      - 2800
-    height: 15
+      - 2400
+      - 2600
+    height: 18
     tags:
       - hall
-      - tv
-  custom/hall2_bean_bag:
-    name: Boucle Bean Bag
+      - cream
+  custom/hall2_pouf_sage:
+    name: Boucle Pouf - Sage
     category: seating
-    type: bean_bag
+    type: ottoman
     collection: custom
-    file: models/custom/hall2_bean_bag.glb
+    file: models/custom/hall2_pouf_sage.glb
     size:
-      - 859
-      - 860
-    height: 799
+      - 524
+      - 524
+    height: 402
     fit: none
-    color_slots:
-      - Fabric
     tags:
       - hall
-      - tv
+      - sage
+  custom/hall2_pouf_cream:
+    name: Boucle Pouf - Cream
+    category: seating
+    type: ottoman
+    collection: custom
+    file: models/custom/hall2_pouf_cream.glb
+    size:
+      - 444
+      - 444
+    height: 362
+    fit: none
+    tags:
+      - hall
+      - cream
+  custom/hall2_drum_table:
+    name: Fluted Drum Side Table
+    category: tables
+    type: side_table
+    collection: custom
+    file: models/custom/hall2_drum_table.glb
+    size:
+      - 420
+      - 420
+    height: 630
+    fit: none
+    tags:
+      - hall
+      - cream
+  custom/hall2_linen_lamp:
+    name: Brass and Linen Floor Lamp
+    category: lighting
+    type: floor_lamp
+    collection: custom
+    file: models/custom/hall2_linen_lamp.glb
+    size:
+      - 419
+      - 419
+    height: 1580
+    lights:
+      bulb0:
+        intensity: 5
+        distance: 2.6
+        room: true
+        beam: down
+      bulb1:
+        intensity: 4
+        distance: 2.6
+        room: true
+        beam: up
+    tags:
+      - hall
+      - cream
   custom/boys_art_1:
     name: Botanical Print - Sun and Moon
     category: decor
@@ -1471,22 +2273,6 @@ library:
       - theatre
       - acoustic
       - existing
-  custom/sound_panel_600:
-    name: Sound Panel 600x1200
-    category: decor
-    type: acoustic_panel
-    collection: custom
-    file: models/custom/sound_panel_600.glb
-    size:
-      - 600
-      - 60
-    height: 1200
-    fit: none
-    use_mount: true
-    tags:
-      - theatre
-      - acoustic
-      - existing
   custom/sound_cloud:
     name: Sound Panel - Ceiling 600x1800
     category: decor
@@ -1535,6 +2321,207 @@ library:
       - theatre
       - acoustic
       - existing
+  custom/studio_desk:
+    name: Studio Desk L-shaped 2530x1900 - Walnut
+    category: tables
+    type: desk
+    collection: custom
+    file: models/custom/studio_desk.glb
+    size:
+      - 2530
+      - 1900
+    height: 1262
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_keyboards:
+    name: Two-tier Keyboard Stand - Stage Piano and Synth
+    category: decor
+    type: piano
+    collection: custom
+    file: models/custom/studio_keyboards.glb
+    size:
+      - 1068
+      - 420
+    height: 1103
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_drumpad:
+    name: Drum Pad on Stand
+    category: decor
+    type: piano
+    collection: custom
+    file: models/custom/studio_drumpad.glb
+    size:
+      - 466
+      - 476
+    height: 963
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_stool:
+    name: Round Studio Stool - Rust
+    category: seating
+    type: chair
+    collection: custom
+    file: models/custom/studio_stool.glb
+    size:
+      - 404
+      - 460
+    height: 508
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_guitar:
+    name: Acoustic Guitar on Stand - Sunburst
+    category: decor
+    type: piano
+    collection: custom
+    file: models/custom/studio_guitar.glb
+    size:
+      - 430
+      - 388
+    height: 1155
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_chair:
+    name: Mesh Work Chair with Headrest - Rust Seat
+    category: seating
+    type: chair
+    collection: custom
+    file: models/custom/studio_chair.glb
+    size:
+      - 674
+      - 546
+    height: 1299
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_record_rug:
+    name: Vinyl Record Rug 1500
+    category: decor
+    type: rug
+    collection: custom
+    file: models/custom/studio_record_rug.glb
+    size:
+      - 1500
+      - 1500
+    height: 11
+    fit: none
+    keep_origin: true
+    tags:
+      - studio
+      - music
+  custom/studio_corner:
+    name: Sound Panel - Corner Slim 250x2100
+    category: decor
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_corner.glb
+    size:
+      - 250
+      - 250
+    height: 2100
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
+  custom/studio_halo_1200:
+    name: Light Frame behind Sound Panel 1200 - Violet
+    category: lighting
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_halo_1200.glb
+    size:
+      - 1200
+      - 40
+    height: 2640
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
+  custom/studio_halo_900:
+    name: Light Frame behind Sound Panel 900 - Amber
+    category: lighting
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_halo_900.glb
+    size:
+      - 900
+      - 40
+    height: 2100
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
+  custom/studio_equaliser:
+    name: Level Meter Lights 2010
+    category: lighting
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_equaliser.glb
+    size:
+      - 2010
+      - 40
+    height: 2100
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
+  custom/studio_neon:
+    name: Neon Sign - Code and Sound Wave
+    category: lighting
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_neon.glb
+    size:
+      - 1830
+      - 80
+    height: 304
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
+  custom/studio_ceiling:
+    name: Ceiling Panel Lights and Wires
+    category: lighting
+    type: acoustic_panel
+    collection: custom
+    file: models/custom/studio_ceiling.glb
+    size:
+      - 2672
+      - 2272
+    height: 190
+    fit: none
+    keep_origin: true
+    use_mount: true
+    tags:
+      - studio
+      - music
   custom/site_fan:
     name: Ceiling Fan - Ivory 3 Blade 1200
     category: lighting
@@ -1580,21 +2567,21 @@ library:
     tags:
       - bedroom
       - kids
-  custom/vetra_sofa_3:
-    name: Vetra 3 Seater Leather Sofa - Olive
+  custom/emila_sectional_grey:
+    name: Emila Left Aligned Sectional Recliner - Grey
     category: seating
     type: sofa
     collection: custom
-    file: models/custom/vetra_sofa_3.glb
+    file: models/custom/emila_sectional_grey.glb
     size:
-      - 2320
-      - 940
-    height: 880
+      - 2370
+      - 1640
+    height: 990
     fit: none
     tags:
       - living
-      - leather
-      - olive
+      - fabric
+      - grey
   custom/atticus_recliner:
     name: Atticus Motorized Swivel Recliner - Shitake Beige
     category: seating
@@ -1610,17 +2597,3 @@ library:
       - living
       - fabric
       - beige
-  custom/plant_areca_small:
-    name: Areca Palm (small)
-    category: decor
-    type: plant
-    collection: custom
-    file: models/custom/plant_areca.glb
-    size:
-      - 400
-      - 400
-    height: 950
-    uniform: true
-    tags:
-      - bedroom
-    color_slots: []

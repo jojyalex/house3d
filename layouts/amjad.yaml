@@ -506,7 +506,7 @@ levels:
         offset: 375
         width: 900
         leaf: lift
-        color: '#9aa3ad'
+        color: glass
         frame: '#7d8287'
       - id: A_gf_tatt
         type: door
@@ -1813,7 +1813,7 @@ levels:
         offset: 375
         width: 900
         leaf: lift
-        color: '#9aa3ad'
+        color: glass
         frame: '#7d8287'
       - id: W_ff_hall
         type: window
@@ -3284,7 +3284,7 @@ levels:
         offset: 375
         width: 900
         leaf: lift
-        color: '#9aa3ad'
+        color: glass
         frame: '#7d8287'
       - id: W_sf_hall
         type: window
